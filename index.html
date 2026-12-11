@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>物理学シリーズ（全63巻・先行公開アルファ版）</title>
+  <meta name="description" content="高校物理を終えたところから、研究室や大学院の入口まで。聞き返さずに自分のペースで1行ずつ式を追える物理学参考書シリーズ（現在 第1〜20巻 無料公開中）。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1d2433;
+      --sub: #5b6472;
+      --line: #c9ced6;
+      --line-soft: #e3e7ee;
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --blue: #1f5fa8;
+      --blue-dark: #174982;
+      --blue-l: #eaf1fa;
+      --orange: #c96a12;
+      --orange-l: #fdf2e6;
+      --green: #2c7a4f;
+      --green-l: #e9f5ee;
+      --gray-l: #f2f4f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "BIZ UDGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header.hero {
+      background: var(--card);
+      border-bottom: 1px solid var(--line-soft);
+      padding: 48px 0 40px;
+    }
+    .alpha-pill {
+      display: inline-block;
+      background: var(--orange-l);
+      color: var(--orange);
+      border: 1px solid rgba(201, 106, 18, 0.3);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.65rem, 3.6vw, 2.25rem);
+      line-height: 1.35;
+      letter-spacing: 0.01em;
+    }
+    .hero-lead {
+      margin: 0 0 22px;
+      font-size: 1.04rem;
+      color: var(--sub);
+      max-width: 760px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 24px 0;
+    }
+    .feature-item {
+      background: var(--gray-l);
+      border-radius: 8px;
+      padding: 13px 15px;
+      font-size: 0.9rem;
+    }
+    .feature-item strong {
+      display: block;
+      color: var(--blue);
+      margin-bottom: 3px;
+      font-size: 0.92rem;
+    }
+    .alpha-box {
+      background: var(--blue-l);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      font-size: 0.92rem;
+      margin-top: 20px;
+    }
+    .alpha-box strong { color: var(--blue-dark); }
+    .zip-bar {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 15px;
+      border-radius: 6px;
+      transition: background 0.15s, border-color 0.15s;
+      text-decoration: none !important;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+      border: 1px solid var(--blue);
+    }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-secondary {
+      background: #fff;
+      color: var(--blue);
+      border: 1px solid var(--blue);
+    }
+    .btn-secondary:hover { background: var(--blue-l); }
+    .btn-zip {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      font-size: 0.84rem;
+      padding: 7px 13px;
+    }
+    .btn-zip:hover { background: var(--gray-l); border-color: var(--sub); }
+
+    main { padding: 36px 0 64px; }
+    .part-section { margin-bottom: 44px; }
+    .part-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 2px solid var(--blue);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .part-header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--ink);
+    }
+    .part-header p {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: var(--sub);
+    }
+    .vol-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .vol-card {
+      background: var(--card);
+      border: 1px solid var(--line-soft);
+      border-radius: 10px;
+      padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(29, 36, 51, 0.03);
+    }
+    .vol-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .vol-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      flex: 1 1 420px;
+    }
+    .vol-badge {
+      display: inline-block;
+      background: var(--blue-l);
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 3px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+    .vol-titles h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      line-height: 1.45;
+    }
+    .vol-sub {
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .vol-meta {
+      margin: 3px 0 0;
+      font-size: 0.82rem;
+      color: var(--sub);
+    }
+    .vol-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .vol-details {
+      margin-top: 10px;
+      border-top: 1px dashed var(--line-soft);
+      padding-top: 8px;
+    }
+    .vol-details summary {
+      cursor: pointer;
+      font-size: 0.84rem;
+      color: var(--sub);
+      user-select: none;
+    }
+    .vol-details summary:hover { color: var(--blue); }
+    .vol-details-body {
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+    .vol-thread {
+      margin: 0 0 10px;
+      color: var(--ink);
+      background: var(--gray-l);
+      padding: 10px 13px;
+      border-radius: 6px;
+    }
+    .vol-outcomes {
+      margin-bottom: 12px;
+      padding-left: 2px;
+    }
+    .vol-outcomes ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+    }
+    .sec-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line-soft);
+    }
+    .sec-list li {
+      display: grid;
+      grid-template-columns: 62px minmax(150px, 210px) 1fr auto;
+      gap: 10px;
+      padding: 6px 4px;
+      border-bottom: 1px solid var(--line-soft);
+      align-items: baseline;
+      font-size: 0.84rem;
+    }
+    .sec-no { color: var(--blue); font-weight: 700; }
+    .sec-title { font-weight: 700; }
+    .sec-desc { color: var(--sub); }
+    .sec-time { color: var(--sub); font-size: 0.78rem; white-space: nowrap; }
+
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--line-soft);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+    }
+    .info-card h2 {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      border-left: 4px solid var(--blue);
+      padding-left: 10px;
+    }
+    .info-card ol, .info-card ul {
+      margin: 8px 0;
+      padding-left: 22px;
+    }
+    .rm-group h4 {
+      margin: 16px 0 6px;
+      color: var(--blue);
+      font-size: 0.96rem;
+    }
+    .rm-group ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 6px 16px;
+    }
+    .rm-group li {
+      font-size: 0.84rem;
+      padding: 4px 0;
+      border-bottom: 1px dotted var(--line-soft);
+    }
+    .rm-group li.is-wip { color: var(--sub); }
+    .rm-no { font-weight: 700; margin-right: 4px; }
+    .rm-tag {
+      font-size: 0.72rem;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .rm-tag.pub { background: var(--green-l); color: var(--green); font-weight: 700; }
+    .rm-tag.wip { background: var(--gray-l); color: var(--sub); }
+
+    footer {
+      background: var(--card);
+      border-top: 1px solid var(--line-soft);
+      padding: 28px 0 40px;
+      font-size: 0.85rem;
+      color: var(--sub);
+    }
+    @media (max-width: 680px) {
+      .vol-actions { width: 100%; }
+      .vol-actions .btn { flex: 1; }
+      .sec-list li {
+        grid-template-columns: 60px 1fr;
+        gap: 4px 8px;
+      }
+      .sec-desc { grid-column: 1 / -1; }
+      .sec-time { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="alpha-pill">先行公開アルファ版（第1巻〜第20巻）</span>
+      <h1>物理学シリーズ（全63巻）</h1>
+      <p class="hero-lead">
+        高校物理を終えたところから、研究室や大学院の入口まで。<br>
+        先生がそばにいなくても、「これは何？」「どうやってこの式になった？」と聞き返さずに、自分のペースで読み進められる参考書のシリーズです。
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <strong>途中式を1行も省かない</strong>
+          式変形は1行ずつ追い、新しい式が出るたびに「意味・符号・単位・確かめ」の4つで読み解きます。
+        </div>
+        <div class="feature-item">
+          <strong>他の本を開き直さなくてよい</strong>
+          使う既習事項はすべて各節の「思い出そう」でその場で言い直します。第1巻は高校数学・物理基礎から出発します。
+        </div>
+        <div class="feature-item">
+          <strong>1節 60〜100分・B5判設計</strong>
+          MacやiPadの画面で本冊と別冊解答を左右に並べて読みやすく、コンビニ等でもそのままB5で印刷できます。
+        </div>
+        <div class="feature-item">
+          <strong>全問に1行ずつの別冊解答</strong>
+          入口テスト・確認問題・クリア条件・到達テストを完備。つまずいた項目には「戻る場所」が書いてあります。
+        </div>
+      </div>
+
+      <div class="alpha-box">
+        <strong>現在の公開状況（v0.1.0-alpha）：</strong>
+        全63巻のうち、頭から順番に審査・検算を終えた <strong>第1巻〜第20巻（計189節・本冊 1,636ページ＋別冊解答 649ページ＝計 2,285ページ）</strong> を無料公開しています。第21巻以降も完成し次第、順次追加していきます。
+        <div class="zip-bar">
+          <a class="btn btn-primary" href="https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v0.1.0-alpha/physics-series_v01-v20_alpha.zip">第1〜20巻 まとめて一括DL（ZIP）</a>
+          <a class="btn btn-zip" href="https://github.com/a-aaoooiii/physics-series-alpha/issues/new?template=feedback.yml" target="_blank" rel="noopener">わかりにくい所・誤植を報告する</a>
+          <a class="btn btn-zip" href="https://github.com/a-aaoooiii/physics-series-alpha" target="_blank" rel="noopener">GitHub リポジトリ</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+      <section class="part-section">
+        <div class="part-header">
+          <div>
+            <h2>第1部　運動と変化</h2>
+            <p>微分・積分の組み立てから、3次元空間の運動・保存則・惑星軌道・剛体の回転まで（第1〜7巻・完結）</p>
+          </div>
+          <a class="btn btn-zip" href="https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v0.1.0-alpha/physics-series_part1_v01-v07.zip">この部をまとめてDL（ZIP）</a>
+        </div>
+        <div class="vol-list">
+          
+        <article class="vol-card" id="v01">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第1巻</span>
+              <div class="vol-titles">
+                <h3>変化を数える<span class="vol-sub">：微分・積分と1次元の運動</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 93ページ（2.0 MB）／ 別冊解答 33ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v01_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v01_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">この巻の主役は、「変化の割合」を測る微分と、「変化の合計」を取り戻す積分です。運動を、時刻を決めると位置が決まる関数として書き、微分で速度と加速度を、積分で逆向きに位置を求めます（第1〜6節）。後半では、力が加速度を決める運動の法則から運動を予言し（第7・8節）、運動方程式を位置で積分し直して、仕事と運動エネルギー、力学的エネルギー保存則にたどり着きます（第9・10節）。この巻で作る道具は、シリーズのこのあとのすべての巻で使い続けます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>位置・速度・加速度のあいだを、微分と積分で自由に行き来できる</li>
+<li>運動方程式を立て、初期条件をつけて積分し、力から運動を予言できる</li>
+<li>仕事と運動エネルギーの関係、力学的エネルギー保存則を自分で導き、エネルギー図から運動の範囲を読める</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">位置と時間</span><span class="sec-desc">原点と向きを決めて、運動を位置の関数 x(t) で書く。変位と道のり</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">速度と微分</span><span class="sec-desc">平均の速度から極限で瞬間の速度を作り、微分と導関数を定義する</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">微分の計算規則</span><span class="sec-desc">積・商・合成関数の微分を、定義から導く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">加速度と2階微分</span><span class="sec-desc">速度の変化の割合と、速くなる・遅くなるの判定</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">積分</span><span class="sec-desc">細い長方形の和の極限、微積分の基本定理、初期条件</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">積分の計算技術</span><span class="sec-desc">置換積分と部分積分。加速度から位置を1回で求める式</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">運動の法則</span><span class="sec-desc">慣性の法則、運動方程式、作用反作用の法則を1次元で</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">運動方程式を積分する</span><span class="sec-desc">一定の力と、時間に依存する力のもとでの運動を予言する</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">仕事と運動エネルギー</span><span class="sec-desc">運動方程式に速度をかけて、位置で積分する</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">ポテンシャルエネルギーとエネルギー保存</span><span class="sec-desc">位置で決まるエネルギー、保存則、エネルギー図と折り返し点</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v02">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第2巻</span>
+              <div class="vol-titles">
+                <h3>近似の技術<span class="vol-sub">：テイラー展開・指数関数・オイラーの公式</span></h3>
+                <p class="vol-meta">全8節 ・ 本冊 77ページ（1.8 MB）／ 別冊解答 33ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v02_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v02_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全8節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">この巻の主役は、関数を「その点での値 + 傾き × ずれ + ⋯」のように、導関数を使った多項式で近似するテイラー展開です。グラフを接線で置きかえる1次の近似から始め（第1節）、指数関数・対数関数を定義から作り直し、三角関数の導関数を導きます（第2・3節）。それらを何次までも精密に近似するのがテイラー展開で、限りなく足した和がいつ値をもつかを、級数の収束として調べます（第4・5節）。後半では数を複素数に広げ、指数関数に i θ を入れると三角関数が現れるオイラーの公式で、振動と回転を1つの指数関数で書きます（第6・7節）。最後に、小角近似・次元解析・桁の見積もりで、物理の式を簡単にし、答えの見当をつける方法をまとめます（第8節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>関数をテイラー展開で多項式に近似し、そのずれの大きさを見積もれる</li>
+<li>指数・対数関数を定義から作り、三角関数の導関数とオイラーの公式を導いて、振動と回転の計算に使える</li>
+<li>小角近似で物理の式を簡単にし、次元と桁で答えの見当をつけられる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">1次の近似</span><span class="sec-desc">グラフを接線で置きかえ、ずれの大きさと誤差の伝わり方を見積もる</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">指数関数と対数関数</span><span class="sec-desc">自然対数を積分で定義し、その逆関数として指数関数を作る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">三角関数の微分</span><span class="sec-desc">sin h / h → 1 から三角関数の導関数を導き、逆三角関数を作る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">テイラー展開</span><span class="sec-desc">導関数をそろえた多項式で近似し、剰余の式で誤差を見積もる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">級数と収束</span><span class="sec-desc">限りなく続く和の値を極限で決め、収束の判定と収束半径を調べる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">複素数と複素平面</span><span class="sec-desc">複素数を平面の矢印として描き、かけ算を回転として読む</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">オイラーの公式</span><span class="sec-desc">e^(i θ) = cos θ + i sin θ を導き、複素指数関数と双曲線関数を作る</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">物理の近似と見積もり</span><span class="sec-desc">小角近似で振り子を単振動の式にし、次元と桁で答えの見当をつける</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v03">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第3巻</span>
+              <div class="vol-titles">
+                <h3>運動方程式を解く<span class="vol-sub">：微分方程式と1自由度の振動</span></h3>
+                <p class="vol-meta">全11節 ・ 本冊 91ページ（2.0 MB）／ 別冊解答 35ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v03_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v03_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全11節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">ばねの力や空気の抵抗のように、力が位置や速度で決まると、運動方程式は「わからない関数と、その導関数を結ぶ式」、つまり微分方程式になり、第1巻のように時刻で積分するだけでは解けません（第1節）。1階の方程式は、変数分離（第2節）と積分因子（第4節）で解き、空気や水の抵抗を受ける運動を調べます（第3節）。2階の方程式では、単振動を振幅・角振動数・位相で読み（第5節）、指数関数を代入して2次方程式に直す方法を作ります（第6節）。振動を複素数で書く約束 e^(-i ω t) をここで決め（第7節）、減衰振動・強制振動・共鳴と、共鳴の鋭さを表す Q値を調べます（第8〜10節）。最後に、安定な平衡点のまわりの小さな運動が単振動になることを示します（第11節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>運動方程式を、変数分離・積分因子・特性方程式で解ける</li>
+<li>減衰振動・強制振動・共鳴を複素表示で解き、Q値で共鳴の鋭さを読める</li>
+<li>安定な平衡点のまわりの小さな運動を単振動として解き、安定性を判定できる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">微分方程式とは</span><span class="sec-desc">力が位置や速度で決まるときの運動方程式を、一般解と特解で読む</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">変数分離</span><span class="sec-desc">変数ごとに分けて積分し、冷めるお茶や流れ出る水の時間を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">抵抗のある運動</span><span class="sec-desc">速さに比例する抵抗と2乗に比例する抵抗で、終端速度を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">1階線形微分方程式</span><span class="sec-desc">積分因子で解き、時刻とともに変わる力への遅れた応答を読む</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">単振動</span><span class="sec-desc">解を a cos (ω t - φ) に書き、振幅・角振動数・位相で読む</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">2階線形微分方程式</span><span class="sec-desc">重ね合わせの原理と特性方程式で、一般解を組み立てる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">複素数で解く振動</span><span class="sec-desc">振動を Re [A e^(-i ω t)] と書き、微分をかけ算に変える</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">減衰振動</span><span class="sec-desc">抵抗の強さで、減衰振動・臨界減衰・過減衰に分かれることを示す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">強制振動と共鳴</span><span class="sec-desc">押され続ける振動の振幅と遅れを求め、共鳴を調べる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">共鳴の鋭さ</span><span class="sec-desc">仕事率の平均から、共鳴の幅 γ と Q値を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第11節</span><span class="sec-title">平衡点のまわりの小さな振動</span><span class="sec-desc">平衡点の安定性を判定し、谷の底の近くの小さな揺れを単振動で表す</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v04">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第4巻</span>
+              <div class="vol-titles">
+                <h3>空間へ<span class="vol-sub">：ベクトル・偏微分・勾配と、仕事とエネルギー</span></h3>
+                <p class="vol-meta">全11節 ・ 本冊 93ページ（2.0 MB）／ 別冊解答 34ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v04_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v04_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全11節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第1〜3巻では、まっすぐな線の上の運動を扱いました。この巻では、それを空間へ広げます。まず、ベクトルの成分・内積・外積を道具としてそろえ（第1〜3節）、位置・速度・加速度をベクトルで書いて、空間での運動方程式を解きます（第4・5節）。次に、場所によって変わる量の変わり方を、偏微分・全微分・勾配で表します（第6〜8節）。最後に、曲がった道に沿った仕事を線積分で求め、仕事が道によらない保存力が、ポテンシャルエネルギー U の勾配 ∇ U を使って F = -∇ U と書けることを示して、力学的エネルギーの保存を空間で導きます（第9〜11節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>ベクトルの内積・外積を使い、空間の運動を成分で書いて運動方程式を解ける</li>
+<li>偏微分・全微分・勾配で、場所によって変わる量の変わり方を表せる</li>
+<li>線積分で仕事を求め、保存力を F = -∇ U と書いて、力学的エネルギーの保存を空間で使える</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">ベクトル</span><span class="sec-desc">成分と基本ベクトルで、変位や力を足し引きする</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">内積</span><span class="sec-desc">なす角とある向きの成分を求め、一定の力の仕事を計算する</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">外積</span><span class="sec-desc">2つのベクトルに垂直なベクトルを作り、面積と体積を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">位置・速度・加速度のベクトル</span><span class="sec-desc">運動をベクトルで書き、等速円運動の加速度を導く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">3次元の運動方程式</span><span class="sec-desc">放物運動と、抵抗を受ける空間の運動を解く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">偏微分</span><span class="sec-desc">1つの変数だけを動かして微分し、順序を入れかえてよいことを示す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">全微分と連鎖律</span><span class="sec-desc">同時に動く変数による変化と、動く点の上での変わり方を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">勾配</span><span class="sec-desc">いちばん急に増える向きを指すベクトルを作り、等高線との関係を読む</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">線積分と仕事</span><span class="sec-desc">曲がった道に沿って、力がする仕事を足し合わせる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">保存力とポテンシャル</span><span class="sec-desc">仕事が道によらない力を、F = -∇ U と書く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第11節</span><span class="sec-title">3次元の力学的エネルギー保存</span><span class="sec-desc">運動エネルギーとポテンシャルエネルギーの和が変わらないことを示す</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v05">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第5巻</span>
+              <div class="vol-titles">
+                <h3>保存則<span class="vol-sub">：運動量・角運動量と質点系、重積分</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 88ページ（1.8 MB）／ 別冊解答 37ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v05_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v05_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第4巻では、力学的エネルギーの保存を空間に広げましたが、そこからわかるのは速さだけで、速度の向きはわかりません。この巻では、運動方程式を時間で積分して運動量を作り、物体どうしが力をおよぼし合うだけなら運動量の和が保存されることを示して、衝突と質点系の重心の運動に使います（第1〜3節）。次に、位置と運動量の外積から角運動量を作り、トルクがはたらかないとき、とくに決まった点に向かう力のもとで、角運動量が保存されることを示します（第4・5節）。後半では、広がった物体を扱うために、平面や空間の領域の上で足し合わせる重積分と、円柱や球に合った座標、座標を取りかえるヤコビアンを用意して、物体の質量・重心・慣性モーメントを計算します（第6〜9節）。最後に、運動を重心の運動と相対運動に分けて、この巻の保存則をまとめます（第10節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>運動量・角運動量の保存則を導き、衝突・質点系・中心力の問題に使える</li>
+<li>重積分を、累次積分・極座標・円筒座標・球座標で計算し、ヤコビアンで座標を取りかえられる</li>
+<li>広がった物体の質量・重心・慣性モーメントを体積積分で求め、質点系の運動を重心の運動と相対運動に分けられる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">運動量と力積</span><span class="sec-desc">運動方程式を時間で積分し、力積と運動量の変化を結びつける</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">衝突</span><span class="sec-desc">反発係数で衝突のあとの速度を決め、失われる運動エネルギーを求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">質点系と重心</span><span class="sec-desc">内力と外力を分け、重心が外力だけで決まる運動をすることを示す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">角運動量とトルク</span><span class="sec-desc">回る勢いと回そうとするはたらきを、外積で表す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">中心力と角運動量保存</span><span class="sec-desc">決まった点に向かう力のもとで、面積速度が一定になることを導く</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">重積分</span><span class="sec-desc">平面や空間の領域の上で足し合わせ、累次積分と極座標で計算する</span><span class="sec-time">90〜110分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">座標変換とヤコビアン</span><span class="sec-desc">円筒座標・球座標の体積要素と、一般の座標の取りかえを扱う</span><span class="sec-time">90〜110分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">連続体の質量と重心</span><span class="sec-desc">密度を定義し直し、広がった物体の質量と重心を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">慣性モーメント</span><span class="sec-desc">回る物体の運動エネルギーと、質量の分布の広がりを計算する</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">重心運動と相対運動</span><span class="sec-desc">運動量・運動エネルギー・角運動量を、2つの部分に分ける</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v06">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第6巻</span>
+              <div class="vol-titles">
+                <h3>惑星の軌道<span class="vol-sub">：中心力とケプラー問題</span></h3>
+                <p class="vol-meta">全8節 ・ 本冊 67ページ（1.5 MB）／ 別冊解答 35ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v06_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v06_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全8節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第5巻までに、運動方程式、エネルギー・運動量・角運動量の保存則、重積分という、力学の道具がそろいました。この巻では、それらをすべて使って、太陽のまわりを回る惑星の軌道という1つの大きな問題を、最後まで解き切ります。まず、球の形をした天体の引力を球殻の定理で求め、そのポテンシャルエネルギーで遠くまで飛ぶ物体を調べ、太陽と惑星の2つの物体の運動を、換算質量を使って1つの物体の運動に直します（第1〜3節）。次に、極座標で運動方程式を書き、角運動量の保存を使って中心からの距離だけの1次元の問題（有効ポテンシャル）に落とし、距離を角の関数として解いて、全エネルギーが負なら軌道が楕円になることを導きます（第4〜6節）。最後に、ケプラーの3つの法則を導き、円軌道の安定性と、力が逆2乗からずれたときに近点の向きが回ることを調べて、一般相対論への入口とします（第7・8節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>球殻の定理で天体の引力を求め、重力ポテンシャルで脱出速度を計算できる</li>
+<li>2体問題を換算質量で1つの物体の問題に直し、極座標の運動方程式と有効ポテンシャルで、中心力のもとでの運動の範囲を調べられる</li>
+<li>逆2乗の引力のもとで軌道の方程式を解いてケプラーの法則を導き、円軌道の安定性と近点の向きの移動を調べられる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">万有引力</span><span class="sec-desc">万有引力の法則を述べ、球が外や中の点におよぼす引力を、球殻の定理で求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">重力ポテンシャル</span><span class="sec-desc">万有引力のポテンシャルエネルギーを作り、遠くまで飛ぶ運動と脱出速度を調べる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">2体問題と換算質量</span><span class="sec-desc">引き合う2つの物体の運動を、重心の運動と、換算質量の1つの物体の運動に分ける</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">極座標の運動方程式</span><span class="sec-desc">中心からの距離と角度で、速度と加速度を書く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">有効ポテンシャル</span><span class="sec-desc">角運動量を使って、距離だけの1次元の問題にし、運動の範囲を調べる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">軌道の方程式</span><span class="sec-desc">距離を角の関数として求め、軌道が円錐曲線になることを示す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">ケプラーの法則</span><span class="sec-desc">楕円の軌道・面積速度一定・周期と長半径の関係を導く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">円軌道の安定性</span><span class="sec-desc">円からずらした軌道を調べ、近点の向きが回るしくみを見る</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v07">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第7巻</span>
+              <div class="vol-titles">
+                <h3>回る世界<span class="vol-sub">：剛体の回転と非慣性系</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 92ページ（1.8 MB）／ 別冊解答 34ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v07_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v07_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第6巻までに、質点や質点の集まりの運動を、地面に立った立場（慣性系）で解く道具がそろいました。この巻では、まず大きさのある物体（剛体）の回転を、固定軸の回転の運動方程式と角速度ベクトルで扱い、転がり運動、実体振り子、こまの歳差運動を調べます（第1〜4節）。次に、見る立場を取りかえて、一定の速度で動く立場では運動の法則が変わらないこと、加速する立場や回る立場では慣性力を加えればよいことを導き、自転する地球の上の運動に使います（第5〜8節）。最後に、粒子をぶつける実験を、衝突径数と断面積で数える方法を作り、原子核を見つけたラザフォードの散乱公式を導きます（第9・10節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>固定軸の回転の運動方程式と転がり運動で剛体の運動を解き、実体振り子とこまの歳差運動を調べられる</li>
+<li>慣性系どうしで運動の法則が変わらないことをガリレイ変換で示し、加速する座標系や回転座標系では、慣性力を加えて運動を調べられる</li>
+<li>衝突径数と断面積で散乱を数え、ラザフォードの散乱公式を導ける</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">固定軸のまわりの回転とつり合い</span><span class="sec-desc">トルクが回り方を変える式と、物体が動き出さない条件を導く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">転がり運動</span><span class="sec-desc">重心の運動と重心のまわりの回転に分け、すべらずに転がる運動を解く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">角速度ベクトル</span><span class="sec-desc">回る軸の向きと回る速さを、1つのベクトルで表す</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">実体振り子とこま</span><span class="sec-desc">大きさのある振り子の周期と、速く回るこまの歳差運動を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">ガリレイ変換と相対性</span><span class="sec-desc">一定の速度で動く立場から見ても、運動の法則が変わらないことを示す</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">加速する座標系</span><span class="sec-desc">加速する立場では、慣性力を加えて運動方程式を使う</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">回転座標系</span><span class="sec-desc">回る立場から見た運動方程式を導き、遠心力とコリオリ力を読む</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">地球の上の運動</span><span class="sec-desc">見かけの重力、落ちる物体の東へのずれ、フーコーの振り子を調べる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">散乱と断面積</span><span class="sec-desc">衝突径数と散乱角で散乱を表し、断面積で数える</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">ラザフォード散乱</span><span class="sec-desc">クーロン力による散乱の微分断面積を求め、原子核の小ささを知る</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        </div>
+      </section>
+      <section class="part-section">
+        <div class="part-header">
+          <div>
+            <h2>第2部　振動から場へ</h2>
+            <p>線形代数・フーリエ解析・弦の波動方程式から、解析力学（ラグランジュ形式・ネーターの定理・ハミルトン形式）まで（第8〜14巻・完結）</p>
+          </div>
+          <a class="btn btn-zip" href="https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v0.1.0-alpha/physics-series_part2_v08-v14.zip">この部をまとめてDL（ZIP）</a>
+        </div>
+        <div class="vol-list">
+          
+        <article class="vol-card" id="v08">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第8巻</span>
+              <div class="vol-titles">
+                <h3>線形代数Ⅰ<span class="vol-sub">：ベクトル空間と行列</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 85ページ（1.9 MB）／ 別冊解答 37ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v08_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v08_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第7巻では、剛体のつり合いで連立方程式を解き、回転座標系で座標軸の回転を使いました。この巻では、それらを行列という1つの道具で扱います。まず、連立方程式を行列で書いて掃き出し法で解き、行列を「ベクトルを動かす操作」として読み直して、行列の積と回転行列を導きます（第1・2節）。次に、足し算と数倍ができるもの全般をベクトルと見て、1次独立・基底・次元を決め、行列式と逆行列で、連立方程式の解のようすを見通します（第3〜6節）。後半は、内積を入れて、成分を内積1回で取り出せる正規直交基底と、基底の取り替えを調べ、成分が複素数のベクトルと、関数のベクトル空間へと広げます（第7〜10節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>連立1次方程式を行列で書いて掃き出し法で解き、行列を線形変換として読んで、積・行列式・逆行列を計算できる</li>
+<li>成分の組や関数もベクトルと見て、1次独立・基底・次元を使って扱える</li>
+<li>内積と正規直交基底で成分を取り出し、基底の取り替え・ユニタリ行列・関数の直交を扱える</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">連立1次方程式と行列</span><span class="sec-desc">連立方程式を行列で書き、掃き出し法で解く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">行列の積と線形変換</span><span class="sec-desc">行列を、ベクトルを動かす操作として読み、積と回転行列を導く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">ベクトル空間</span><span class="sec-desc">足し算と数倍ができるものを、まとめてベクトルと見る</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">1次独立と基底</span><span class="sec-desc">むだがなく足りているベクトルの組で、次元を決める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">行列式</span><span class="sec-desc">面積と体積の倍率を、行列の成分から計算する</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">逆行列</span><span class="sec-desc">操作をもとに戻す行列を作り、階数で解のようすを見通す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">内積空間と直交基底</span><span class="sec-desc">内積で大きさと直交を決め、成分を内積で取り出す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">基底の取り替え</span><span class="sec-desc">基底を変えたときの、成分と行列の変わり方を調べる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">複素ベクトルとユニタリ行列</span><span class="sec-desc">成分が複素数のベクトルの内積と、大きさを変えない行列</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">関数のベクトル空間</span><span class="sec-desc">関数の内積を積分で作り、sin の関数の直交を確かめる</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v09">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第9巻</span>
+              <div class="vol-titles">
+                <h3>線形代数Ⅱ<span class="vol-sub">：固有値・対角化と基準振動</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 86ページ（1.9 MB）／ 別冊解答 35ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v09_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v09_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第8巻では、行列を、ベクトルを動かす操作として扱いました。この巻では、行列をかけても同じ直線の上にとどまるベクトル（固有ベクトル）を探し、それを基底にすると、行列が対角に数を並べただけの形になることを見ます（第1・2節）。物理に出てくる対称な行列やエルミート行列は、固有値が実数で、たがいに直交する固有ベクトルで必ず対角化できます（第3・4節）。これを使って、2次の式を2乗の和に直してつり合いの安定を判定し、たがいに影響し合って変わる量の微分方程式を解きます（第5・6節）。後半は、ばねでつながれたおもりの振動を、それぞれが単振動する基準振動に分け、うなり、たくさんのおもりの列の分散関係、外からゆさぶったときの共鳴を調べます（第7〜10節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>固有値と固有ベクトルを求めて行列を対角化し、実対称行列とエルミート行列を、直交行列・ユニタリ行列で対角化できる</li>
+<li>2次形式を主軸変換して正定値かどうかを判定し、連立線形微分方程式を、対角化と行列の指数関数で解ける</li>
+<li>連成振動を基準振動と基準座標に分け、うなり、おもりの列の分散関係、連成系の共鳴を説明できる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">固有値と固有ベクトル</span><span class="sec-desc">行列をかけても向きの直線が変わらないベクトルと、その伸び縮みの倍率を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">対角化</span><span class="sec-desc">固有ベクトルを基底にして、行列を対角に数が並ぶ形に直す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">実対称行列</span><span class="sec-desc">転置しても変わらない行列を、直交する固有ベクトルで必ず対角化する</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">エルミート行列</span><span class="sec-desc">複素数の行列に広げ、ユニタリ行列で対角化する</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">2次形式</span><span class="sec-desc">座標軸を回して2乗の和に直し、つり合いの安定を判定する</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">連立微分方程式と行列</span><span class="sec-desc">からみ合った変化を、固有ベクトルの向きに分けて解く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">連成振動</span><span class="sec-desc">ばねでつながれた振動を、基準振動に分け、うなりを説明する</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">基準座標</span><span class="sec-desc">基準振動の大きさを座標にして、運動とエネルギーをばらばらにする</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">たくさんの質点の振動</span><span class="sec-desc">おもりの列の基準振動と、角振動数が波長で決まる関係を導く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">連成系の強制振動</span><span class="sec-desc">外からゆさぶったときに、基準振動ごとに起こる共鳴を調べる</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v10">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第10巻</span>
+              <div class="vol-titles">
+                <h3>フーリエ解析<span class="vol-sub">：波を成分に分ける</span></h3>
+                <p class="vol-meta">全11節 ・ 本冊 103ページ（2.4 MB）／ 別冊解答 36ページ（0.8 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v10_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v10_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全11節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">どんな波形も単振動の形の重ね合わせで書けることを、この巻では、第8巻の関数の内積から組み立てます。まず、くり返す形を、たがいに直交する cos と sin（まとめれば e^(i k x)）に分け、係数を内積で取り出します（第1〜3節）。限りなく多くの部品を足した和が、どんな意味でもとの形に近づくのかも確かめます（第4節）。次に、周期を限りなく長くして、くり返さない形を連続した波数の成分に分けるフーリエ変換を作り、その性質と、ガウス関数・デルタ関数・畳み込みという道具をそろえます（第5〜9節）。最後に、時刻の信号を角振動数の成分に分け、振動子のような線形な系の応答を、「成分ごとの倍率」と「瞬間の力への応答の重ね合わせ」の2通りで求めます（第10・11節）。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>周期関数をフーリエ級数（三角関数と複素数の形）に分けて係数を内積で求め、パーセバルの等式とギブス現象から、収束のようすを説明できる</li>
+<li>フーリエ変換とその性質を使い、ガウス関数・デルタ関数・畳み込みを扱って、幅の反比例関係を説明できる</li>
+<li>時間の信号をスペクトルに分け、線形な系の応答を、応答関数とインパルス応答の両方で求められる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">波形を成分に分ける</span><span class="sec-desc">くり返す形を、たがいに直交する cos と sin の和に分ける</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">フーリエ級数</span><span class="sec-desc">限りなく多くの部品の和で、周期 2 L の関数や弦の形を表す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">複素フーリエ級数</span><span class="sec-desc">e^(i k x) の形にまとめ、N 個の点の離散フーリエ変換も作る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">収束とパーセバルの等式</span><span class="sec-desc">部分和の近づき方、大きさの分け方、値が飛ぶ点の飛び出しを調べる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">フーリエ変換</span><span class="sec-desc">周期を限りなく長くして、くり返さない形を波数の分布に分ける</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">フーリエ変換の性質</span><span class="sec-desc">ずらす・のばす・微分する・x をかける操作が、変換でどうなるか</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">ガウス関数と幅</span><span class="sec-desc">ガウス積分、ガウス関数の変換、幅の反比例関係、ガンマ関数</span><span class="sec-time">90〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">デルタ関数</span><span class="sec-desc">1点に集中した量を、細く高い山の極限として扱う</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">畳み込み</span><span class="sec-desc">点の応答を重ね合わせる計算と、その変換がかけ算になること</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">時間と振動数</span><span class="sec-desc">時刻の信号を角振動数に分け、スペクトルとエネルギーを調べる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第11節</span><span class="sec-title">線形応答</span><span class="sec-desc">応答関数とインパルス応答で、どんな力への応答も求める</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v11">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第11巻</span>
+              <div class="vol-titles">
+                <h3>粒子から場へ<span class="vol-sub">：弦の波動方程式と波の性質</span></h3>
+                <p class="vol-meta">全11節 ・ 本冊 91ページ（2.0 MB）／ 別冊解答 33ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v11_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v11_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全11節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第9巻で基準振動を求めた、ばねでつながったおもりの列から出発し、おもりの間隔を限りなく小さくして、たくさんの運動方程式の組を、場所と時刻の関数についての1本の式（波動方程式）にまとめます（第1節）。張られた弦の小さな部分に運動方程式を立てても、同じ式が出てきます（第2節）。この式を、ダランベールの解、正弦波、定在波、モード展開の4つの見方で解き（第3〜6節）、波が運ぶエネルギーと、性質の違う弦のつなぎ目での反射と透過を調べます（第7・8節）。最後に、波の速さが振動数によって違う物体（分散）、3次元の空間を伝わる波、2つの波の干渉へ広げます（第9〜11節）。ここで作る波の数学は、電磁波（第23巻）でも物質波（第38巻）でもそのまま使い、そこでは「何が波打つか」だけを新しく学べばよいようにします。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>おもりの列の連続極限と、張られた弦の小さな部分の運動方程式の両方から、波動方程式を導ける</li>
+<li>ダランベールの解・正弦波・定在波・モード展開で波動方程式を解き、波のエネルギーと、つなぎ目での反射と透過を求められる</li>
+<li>分散のある波の群速度、3次元の平面波と球面波、2つの波の干渉を、同じ道具で説明できる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">格子から弦へ</span><span class="sec-desc">おもりの列の間隔を0にして、波動方程式を導く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">張られた弦</span><span class="sec-desc">弦の小さな部分に運動方程式を立て、波の速さ √(S / ρ) を得る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">ダランベールの解</span><span class="sec-desc">どんな解も、右へ進む形と左へ進む形の和になる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">正弦波</span><span class="sec-desc">波長・振動数・波数・角振動数と、位相速度、複素表示</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">定在波と境界条件</span><span class="sec-desc">端の条件が許される波長を決め、弦の基準振動が現れる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">弦の振動をモードに分ける</span><span class="sec-desc">変数分離法とフーリエ級数で、どんな動きも基準振動の和に分ける</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">波のエネルギー</span><span class="sec-desc">エネルギーの密度と流れ、進行波・定在波・モードのエネルギー</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">反射と透過</span><span class="sec-desc">つなぎ目の条件と波のインピーダンスで、反射率と透過率を求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">分散と群速度</span><span class="sec-desc">速さが振動数で違うとき、波のかたまりが進む速さ</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">3次元の波</span><span class="sec-desc">3次元の波動方程式、平面波と波数ベクトル、球面波</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第11節</span><span class="sec-title">干渉</span><span class="sec-desc">同じ振動数の波が重なって、強め合う場所と弱め合う場所が並ぶ</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v12">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第12巻</span>
+              <div class="vol-titles">
+                <h3>解析力学Ⅰ<span class="vol-sub">：変分法と最小作用の原理</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 85ページ（1.8 MB）／ 別冊解答 32ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v12_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v12_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第1〜7巻では、力をベクトルで足し合わせて運動方程式を立ててきましたが、この巻では、運動エネルギーとポテンシャルエネルギーから作る1つの関数（ラグランジアン）から、運動方程式を導く書き方へ移ります。まず、位置を必要な数だけの座標（一般化座標）で表し（第1節）、関数全体に1つの数を対応させる汎関数とその変分、停留の条件であるオイラー-ラグランジュ方程式を作って、針金や膜の形を求めます（第2〜4節）。次に、運動は作用を停留させるように起こるという最小作用の原理を立て、どんな座標でも同じ形のラグランジュ方程式を使って、拘束のある問題を力を考えずに解きます（第5・6節）。最後に、保存量・拘束力・回る座標系・2重振り子へ広げます（第7〜10節）。ここで作る書き方は、場の理論（第31巻）まで使い続けます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>汎関数の変分からオイラー-ラグランジュ方程式を導き、最速降下線や懸垂線のような「形を決める」問題を解ける</li>
+<li>ラグランジアン L = T - U と最小作用の原理から、どんな一般化座標でも運動方程式を導き、拘束力を未定乗数で求められる</li>
+<li>循環座標から保存量を見つけ、回る座標系や2重振り子のような問題を、力のベクトルを使わずに解ける</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">一般化座標</span><span class="sec-desc">拘束と自由度を数え、位置を必要な数の座標で表す</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">汎関数と変分</span><span class="sec-desc">関数全体に数を対応させ、少しずらしたときの変わり方を調べる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">オイラー-ラグランジュ方程式</span><span class="sec-desc">停留の条件を、1本の微分方程式にする</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">変分法の例</span><span class="sec-desc">第一積分で、最速降下線と2つの輪のあいだの膜を求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">作用とラグランジアン</span><span class="sec-desc">運動は、作用 ∫ (T - U) dt を停留させる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">ラグランジュ方程式を使う</span><span class="sec-desc">どんな一般化座標でも、同じ手順で運動方程式を出す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">一般化運動量</span><span class="sec-desc">ラグランジアンに含まれない座標から、保存量を見つける</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">拘束と未定乗数</span><span class="sec-desc">拘束に乗数をかけて足し、拘束力と懸垂線を求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">回転座標系のラグランジアン</span><span class="sec-desc">回る座標で書くと、遠心力とコリオリ力が自然に現れる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">2重振り子</span><span class="sec-desc">自由度2の振り子の基準振動と、大きな振れの運動</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v13">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第13巻</span>
+              <div class="vol-titles">
+                <h3>解析力学Ⅱ<span class="vol-sub">：ネーターの定理、微小振動、剛体</span></h3>
+                <p class="vol-meta">全9節 ・ 本冊 82ページ（1.8 MB）／ 別冊解答 32ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v13_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v13_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全9節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第12巻では、ラグランジアンから運動方程式を導く書き方を手に入れ、ラグランジアンに含まれない座標から保存量が出ることを見ました。この巻では、その裏にある「対称性」を取り出し、ラグランジアンを変えない変換から保存量を作るネーターの定理にまとめます。運動量・角運動量・エネルギーの保存が、1つの原理から出てきます。後半は、同じ道具で、つり合いのまわりの小さな振動を質量行列で基準振動に分け、分子の振動に使います。最後に、剛体の向きをオイラー角で表し、慣性テンソルとオイラーの運動方程式で回る物体を調べ、重力のもとで回るこまを近似なしに解きます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>ラグランジアンを変えない変換（対称性）から、運動量・角運動量・エネルギーの保存を、ネーターの定理で導ける</li>
+<li>自由度がいくつあっても、つり合いのまわりの小さな振動を、質量行列を使って基準振動に分けて解ける</li>
+<li>剛体の向きをオイラー角で表し、慣性テンソルとオイラーの運動方程式、こまのラグランジアンで、回る物体の運動を調べられる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">対称性と保存則</span><span class="sec-desc">系をずらしても回してもラグランジアンが変わらないことから、保存量を見つける</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">ネーターの定理</span><span class="sec-desc">変換を少しだけ行ったときの変わり方から、保存量の式を作る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">エネルギーの保存</span><span class="sec-desc">時刻をずらす対称性から、エネルギー関数の保存を導く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">微小振動の一般論</span><span class="sec-desc">つり合いのまわりの小さな振動を、2つの行列で基準振動に分ける</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">分子の振動</span><span class="sec-desc">直線の分子の伸び縮みの振動と、縮退した曲がりの振動</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">オイラー角</span><span class="sec-desc">剛体の向きを3つの角で表し、角速度をその時間微分で書く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">慣性テンソル</span><span class="sec-desc">角運動量と角速度を結ぶ3行3列の慣性と、主軸</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">オイラーの運動方程式</span><span class="sec-desc">物体といっしょに回る軸で、自由な回転の安定性を調べる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">対称こま</span><span class="sec-desc">オイラー角のラグランジアンで、歳差運動と章動を解く</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v14">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第14巻</span>
+              <div class="vol-titles">
+                <h3>解析力学Ⅲ<span class="vol-sub">：ハミルトン形式と相空間</span></h3>
+                <p class="vol-meta">全9節 ・ 本冊 74ページ（1.7 MB）／ 別冊解答 33ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v14_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v14_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全9節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第12・13巻では、ラグランジアンで運動を書き、その対称性から保存量を導きました。この巻では、速度の代わりに一般化運動量を変数にして、座標と運動量を対等に並べたハミルトン形式に移り、運動を、座標と運動量の組がつくる相空間の中の流れとして見ます。その流れの上で、量の変わり方をポアソン括弧で書き、変数を正準変換で取りかえ、相空間の体積が保たれること（リウヴィルの定理）や、ゆっくりした変化に負けない量（断熱不変量）を導きます。最後に、保存量が対称性の変換を生み出す量でもあることを、角運動量のポアソン括弧で確かめます。これらの道具は、統計力学と量子力学が、そのままの形で受け継ぎます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>ラグランジアンをルジャンドル変換してハミルトニアンを作り、座標と運動量の正準方程式で運動を解ける</li>
+<li>運動を相空間の流れとして描き、ポアソン括弧で保存量を調べ、正準変換やハミルトン-ヤコビ方程式で解きやすい変数に取りかえられる</li>
+<li>相空間の体積の保存、作用変数と断熱不変量、回転の生成子を、統計力学と量子力学へつながる形で使える</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">ルジャンドル変換</span><span class="sec-desc">情報を失わずに、変数をグラフの傾きに取りかえる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">ハミルトニアンと正準方程式</span><span class="sec-desc">速度を運動量に取りかえ、1階の運動方程式の組にする</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">相空間</span><span class="sec-desc">状態を点として描き、運動を交わらない軌道として見る</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">ポアソン括弧</span><span class="sec-desc">どんな量の変わり方も、ハミルトニアンとの括弧で書く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">正準変換</span><span class="sec-desc">座標と運動量を混ぜ合わせた、解きやすい変数に取りかえる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">リウヴィルの定理</span><span class="sec-desc">相空間の点の集まりの体積は、運動で変わらない</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">ハミルトン-ヤコビ方程式</span><span class="sec-desc">すべての変数が一定になる変換を探し、作用で運動を解く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">作用変数と断熱不変量</span><span class="sec-desc">軌道が囲む面積が、周期を決め、ゆっくりした変化で保たれる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">回転の生成子</span><span class="sec-desc">保存量は、対称性の変換を生み出す量でもある</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        </div>
+      </section>
+      <section class="part-section">
+        <div class="part-header">
+          <div>
+            <h2>第3部　電場と磁場</h2>
+            <p>ベクトル解析（発散・回転・曲線座標）から、静電場・導体・静磁場・電磁誘導まで（第15〜20巻公開中／第21〜24巻は順次追加予定）</p>
+          </div>
+          <a class="btn btn-zip" href="https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v0.1.0-alpha/physics-series_part3_v15-v20.zip">この部をまとめてDL（ZIP）</a>
+        </div>
+        <div class="vol-list">
+          
+        <article class="vol-card" id="v15">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第15巻</span>
+              <div class="vol-titles">
+                <h3>ベクトル解析Ⅰ<span class="vol-sub">：流束と発散、ガウスの定理</span></h3>
+                <p class="vol-meta">全9節 ・ 本冊 83ページ（1.8 MB）／ 別冊解答 31ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v15_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v15_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全9節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">この巻の主役は流束、つまり「面を通り抜ける量」です。まず、場を矢印と線で描く方法を確かめ（第1節）、面を通り抜ける量を数えます（第2節）。次に、小さな箱から出ていく流束を数えて、各点の湧き出しを測る発散を作り（第3節）、箱を積み上げて、面の流束と中の発散を結ぶガウスの定理を得ます（第4節）。
+
+後半では、この道具を曲がった面（第5節）や対称な場（第6節）で使えるようにし、点に集まった湧き出しをデルタ関数で書きます（第7節）。最後に、勾配の発散であるラプラシアン（第8節）を経て、保存則を各点で書く連続の式と、熱の広がりを表す拡散方程式にたどり着きます（第9節）。どれも、第17巻で電場の法則を書くときに、そのまま使う道具です。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>流束・発散・ガウスの定理を、小さな箱の出入りから自分で組み立てて説明できる</li>
+<li>平面・球面・円筒面を通る流束を計算し、ガウスの定理で検算できる</li>
+<li>点に集まった湧き出し、ラプラシアン、連続の式を使って、場の法則を各点で成り立つ式として書ける</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">場</span><span class="sec-desc">空間の各点に値がある量を、矢印と流線で描いて読む</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">流束</span><span class="sec-desc">面を通り抜ける量を、法線ベクトルとの内積で数える</span><span class="sec-time">60〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">発散</span><span class="sec-desc">小さな箱から出ていく流束で、各点の湧き出しを測る</span><span class="sec-time">60〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">ガウスの定理</span><span class="sec-desc">箱を積み上げて、面の流束と中の発散を結ぶ</span><span class="sec-time">60〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">曲がった面の面積分</span><span class="sec-desc">面を小さな平行四辺形に分けて、球面や円筒の流束を計算する</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">対称な場の発散</span><span class="sec-desc">薄い殻の出入りから、球対称・軸対称な場の発散を求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">逆2乗の場と点の湧き出し</span><span class="sec-desc">原点に集まった湧き出しを、デルタ関数で書く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">ラプラシアン</span><span class="sec-desc">勾配の発散が「まわりの平均との差」を測ることを見る</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">連続の式と拡散方程式</span><span class="sec-desc">保存則を各点で書き、熱の広がりを式にする</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v16">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第16巻</span>
+              <div class="vol-titles">
+                <h3>ベクトル解析Ⅱ<span class="vol-sub">：回転とストークスの定理、曲線座標</span></h3>
+                <p class="vol-meta">全7節 ・ 本冊 55ページ（1.3 MB）／ 別冊解答 24ページ（0.5 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v16_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v16_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全7節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第15巻で閉じた面の流束から場の「湧き出し」を測り、発散とガウスの定理を作ったのに続いて、この巻では場の「渦」を測ります。閉じた道にそった循環を小さな道の面積で割って回転を作り、大きな道の循環を面の上の回転に結ぶストークスの定理を導きます。回転が0の場はポテンシャルの勾配で、発散が0の場はベクトルポテンシャルの回転で書けますが、領域に穴があると例外が生まれます。後半では、球座標や円筒座標で勾配・発散・回転・ラプラシアンを書き、場が湧き出しと渦から組み立てられること（ヘルムホルツの定理）を示します。マクスウェル方程式は電場と磁場の発散と回転を決める式なので、この巻の道具がそのまま使われます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>閉じた道にそった循環と回転で場の「渦」を測り、ストークスの定理で線積分と面積分を行き来できる</li>
+<li>回転が0の場をポテンシャルの勾配で、発散が0の場をベクトルポテンシャルの回転で表し、穴のある領域での例外を見分けられる</li>
+<li>球座標と円筒座標で勾配・発散・回転・ラプラシアンを計算し、ベクトル解析の公式とヘルムホルツの定理を使える</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">循環</span><span class="sec-desc">閉じた道にそって場を足し合わせ、「回っている」ようすを測る</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">回転</span><span class="sec-desc">小さな道の面積あたりの循環を、偏微分で書く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">ストークスの定理</span><span class="sec-desc">縁の循環を、面の上の回転の面積分で数える</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">渦なしの場と湧き出しなしの場</span><span class="sec-desc">ポテンシャルとベクトルポテンシャルで書ける条件と、穴のある領域</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">曲線座標の勾配と発散</span><span class="sec-desc">球座標や円筒座標の単位ベクトルとスケール因子で、勾配と発散を書く</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">曲線座標の回転とラプラシアン</span><span class="sec-desc">曲がった道の循環と、勾配の発散</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">ベクトル解析の公式</span><span class="sec-desc">積の微分と回転の回転の公式、ヘルムホルツの定理</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v17">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第17巻</span>
+              <div class="vol-titles">
+                <h3>静電場Ⅰ<span class="vol-sub">：ガウスの法則とポテンシャル</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 79ページ（1.7 MB）／ 別冊解答 32ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v17_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v17_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">この巻は、止まった電荷どうしの力を表すクーロンの法則という1つの実験事実から出発し、力を電荷で割った電場を、線や面に広がった電荷について積分で求めます。第15巻の流束とガウスの定理を使って、クーロンの法則をガウスの法則と、各点の式 div E = ρ / ε₀ に書き直します。第16巻の回転を使うと、静電場には渦がなく、電場は静電ポテンシャルの勾配で書けます。2つを合わせたポアソン方程式と、その解がただ1つに決まること（解の一意性）が、この巻の到達点です。最後に、正と負の電荷の組（電気双極子）を遠くから見ます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>クーロンの法則と重ね合わせから、点電荷・線・面・球の電場を、積分とガウスの法則で求められる</li>
+<li>静電場の2つの性質 div E = ρ / ε₀ と rot E = 0 を導き、静電ポテンシャルを計算して、エネルギーや電場に結びつけられる</li>
+<li>ポアソン方程式を解き、解がただ1つに決まることを示せる。電気双極子のポテンシャルと電場を求められる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">クーロンの法則</span><span class="sec-desc">電荷どうしが及ぼし合う力と、電荷の性質</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">電場</span><span class="sec-desc">電荷のまわりの空間に、力の場を描く</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">電場の計算</span><span class="sec-desc">線や面に広がった電荷の電場を、積分で求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">ガウスの法則</span><span class="sec-desc">閉じた面から出ていく電場は、中の電荷で決まる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">ガウスの法則の使い方</span><span class="sec-desc">対称性を使って、積分せずに電場を求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">ガウスの法則の微分形</span><span class="sec-desc">電荷のあるところが、電場の湧き出し口</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">静電ポテンシャル</span><span class="sec-desc">電場を、1つの関数の勾配で表す</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">ポテンシャルの計算</span><span class="sec-desc">ベクトルの和の代わりに、数の和で求める</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">ポアソン方程式</span><span class="sec-desc">電荷とポテンシャルを、1本の微分方程式で結ぶ</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">電気双極子</span><span class="sec-desc">正と負の電荷が並んだときの、遠くのポテンシャル</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v18">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第18巻</span>
+              <div class="vol-titles">
+                <h3>静電場Ⅱ<span class="vol-sub">：導体、静電エネルギー、多重極</span></h3>
+                <p class="vol-meta">全8節 ・ 本冊 67ページ（1.5 MB）／ 別冊解答 26ページ（0.6 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v18_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v18_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全8節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第17巻では、電荷の位置がはじめからわかっているとして、電場とポテンシャルを求めました。この巻では、電荷が自由に動く導体を入れます。導体の中では電場が0になり、電荷の配置は、導体の表面でポテンシャルが一定という条件から決まるので、電場の問題は、境界の条件を満たすポテンシャルを探す問題（境界値問題）になります。解の一意性を土台に、鏡像法、平均値の性質と緩和法、ラプラス方程式の解の組み合わせで、この問題を解いていきます。あわせて、電場がエネルギーをもつという見方と、遠くから見た電荷の集まりを整理する多重極展開を手に入れます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>導体のまわりの電場を、境界の条件を満たすポテンシャルを探す問題として述べ、解の一意性を使って、鏡像法やラプラス方程式の解の組み合わせで解ける</li>
+<li>静電容量と静電エネルギーを計算し、エネルギーを電場の中にたくわえられたものとして見て、導体にはたらく力を求められる</li>
+<li>電荷のない場所のポテンシャルの性質（平均値の性質）から緩和法を組み立て、遠くのポテンシャルを多重極展開で整理できる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">導体</span><span class="sec-desc">電荷が自由に動く物体では、中の電場が消える</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">静電容量</span><span class="sec-desc">導体にためた電荷と、ポテンシャルの比</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">静電エネルギー</span><span class="sec-desc">電荷を集める仕事は、電場の中にたくわえられる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">導体にはたらく力</span><span class="sec-desc">表面の電荷を引っぱる力と、エネルギーの変化から求める力</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">鏡像法</span><span class="sec-desc">導体の代わりに見かけの電荷を置いて、境界の条件を満たす</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">ラプラス方程式の解の性質</span><span class="sec-desc">電荷のない場所のポテンシャルは、まわりの平均に等しい</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">多重極展開</span><span class="sec-desc">遠くから見た電荷の集まりを、全電荷・双極子・4重極で表す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">一様電場の中の導体球</span><span class="sec-desc">ラプラス方程式の解を組み合わせて、境界の条件を満たす</span><span class="sec-time">70〜90分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v19">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第19巻</span>
+              <div class="vol-titles">
+                <h3>静磁場<span class="vol-sub">：電流がつくる磁場</span></h3>
+                <p class="vol-meta">全10節 ・ 本冊 79ページ（1.8 MB）／ 別冊解答 31ページ（0.7 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v19_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v19_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全10節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第17・18巻では止まった電荷がつくる電場を調べましたが、この巻では、電流と、電流がつくる磁場を調べます。まず、動く電荷が受ける力（ローレンツ力）で磁場を決めます。次に、ビオ-サバールの法則から出発して、静電場と同じ2つの問い「湧き出しはあるか」「渦はあるか」を調べます。磁場には湧き出しがなく（div B = 0）、渦の源は電流です（アンペールの法則）。最後に、磁場をベクトルポテンシャルで表し、小さな円電流が磁石と同じはたらきをする（磁気双極子）ことを見ます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>電流を電流密度で表し、ローレンツ力で磁場を決めて、磁場の中の荷電粒子の運動と、電流にはたらく力を計算できる</li>
+<li>ビオ-サバールの法則で磁場を求め、div B = 0 とアンペールの法則 rot B = μ₀ J を導いて使える</li>
+<li>磁場をベクトルポテンシャルで表し、小さな円電流を磁気双極子として、トルク・エネルギー・角運動量との関係を説明できる</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">電流</span><span class="sec-desc">電荷の流れを、面を通り抜ける量と、各点の密度で表す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">ローレンツ力</span><span class="sec-desc">動く電荷が受ける、速度に垂直な力から、磁場を決める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">電流にはたらく力</span><span class="sec-desc">導線の中の電荷が受けるローレンツ力を、足し合わせる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">ビオ-サバールの法則</span><span class="sec-desc">電流の小さな部分がつくる磁場を、足し合わせる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">磁場の計算</span><span class="sec-desc">円電流とソレノイドの磁場を、ビオ-サバールの法則で求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">磁場の発散</span><span class="sec-desc">磁場には湧き出しがない</span><span class="sec-time">60〜80分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">アンペールの法則</span><span class="sec-desc">磁場の渦の源は電流</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第8節</span><span class="sec-title">アンペールの法則の使い方</span><span class="sec-desc">対称性で形を決めて、循環から大きさを求める</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第9節</span><span class="sec-title">ベクトルポテンシャル</span><span class="sec-desc">磁場を回転で書き、静電場と同じ方程式にする</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第10節</span><span class="sec-title">磁気双極子</span><span class="sec-desc">小さな円電流は、遠くから見ると「磁石」になる</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        <article class="vol-card" id="v20">
+          <div class="vol-main">
+            <div class="vol-head">
+              <span class="vol-badge">第20巻</span>
+              <div class="vol-titles">
+                <h3>電磁誘導<span class="vol-sub">：ファラデーの法則とインダクタンス</span></h3>
+                <p class="vol-meta">全7節 ・ 本冊 66ページ（1.4 MB）／ 別冊解答 26ページ（0.6 MB）</p>
+              </div>
+            </div>
+            <div class="vol-actions">
+              <a class="btn btn-primary" href="pdf/v20_本冊.pdf" target="_blank" rel="noopener">本冊 PDF</a>
+              <a class="btn btn-secondary" href="pdf/v20_別冊解答.pdf" target="_blank" rel="noopener">別冊解答 PDF</a>
+            </div>
+          </div>
+          <details class="vol-details">
+            <summary>この巻のあらすじ・節の一覧を見る（全7節）</summary>
+            <div class="vol-details-body">
+              <p class="vol-thread">第19巻では、変わらない電流がつくる磁場を調べました。この巻では、磁場が時間とともに変わったり、回路が磁場の中を動いたりすると、回路に起電力が生まれること（電磁誘導）を調べます。起電力は回路を通る磁束の減る割合に等しく（ファラデーの法則）、電荷を押すのは、回路が動くときは磁場からの力、磁場が変わるときは静電場と違って循環をもつ電場です。回路の電流の変化が、その回路自身や近くの回路に起電力を生むことをインダクタンスで表し、電流を流す仕事が磁場のエネルギーとしてたくわえられることを示します。最後に、コイルとコンデンサーの回路が、第3巻のばねと同じ式で振動し、共鳴することを確かめます。</p>
+              <div class="vol-outcomes">
+                <strong>この巻を終えるとできるようになること</strong>
+                <ul><li>動く回路と変わる磁場の起電力を、ファラデーの法則 ℰ = -d Φ / d t と、その微分形 rot E = -∂ B / ∂ t で求められる</li>
+<li>レンツの法則と渦電流、相互インダクタンスと自己インダクタンスを使って、誘導電流の向きと大きさを求められる</li>
+<li>磁場のエネルギー密度 B^2 / (2 μ₀) を導き、RLC回路の振動と共鳴を、ばねの振動と同じ方法で解ける</li></ul>
+              </div>
+              <ol class="sec-list"><li><span class="sec-no">第1節</span><span class="sec-title">運動起電力</span><span class="sec-desc">磁場の中を動く導線が、電荷を押して電流を流す</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第2節</span><span class="sec-title">ファラデーの法則</span><span class="sec-desc">磁場が時間とともに変わると、止まった回路にも起電力が生まれる</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第3節</span><span class="sec-title">ファラデーの法則の微分形</span><span class="sec-desc">変わる磁場のまわりを、電場が渦を巻いて回る</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第4節</span><span class="sec-title">レンツの法則と渦電流</span><span class="sec-desc">誘導電流は、磁束の変化を妨げる向きに流れる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第5節</span><span class="sec-title">インダクタンス</span><span class="sec-desc">電流の変わり方から起電力を決める、回路の形だけで決まる係数</span><span class="sec-time">80〜100分</span></li>
+<li><span class="sec-no">第6節</span><span class="sec-title">磁場のエネルギー</span><span class="sec-desc">電流を流す仕事は、磁場にたくわえられる</span><span class="sec-time">70〜90分</span></li>
+<li><span class="sec-no">第7節</span><span class="sec-title">回路の振動</span><span class="sec-desc">電場と磁場がエネルギーを受け渡し、回路の中に振動が生まれる</span><span class="sec-time">80〜100分</span></li></ol>
+            </div>
+          </details>
+        </article>
+        </div>
+      </section>
+
+    <section class="info-card">
+      <h2>おすすめの読み方</h2>
+      <ol>
+        <li>巻の最初の<strong>「入口テスト」</strong>（20〜30分）で、前の巻までの道具がそろっているかを確かめます。できなかった問題は、別冊解答に書いてある「戻る場所」だけを復習すれば十分です。</li>
+        <li>各節は、<strong>①できるようになること → ②式を手で写しながら本文を読む → ③例題を答えを隠して解く → ④確認問題を解いて別冊で答え合わせ → ⑤クリア条件にチェック</strong> の順に進めます。</li>
+        <li>すべての節を終えたら、巻末の<strong>「到達テスト」</strong>にヒントなしで取り組みます。</li>
+      </ol>
+      <p style="margin:8px 0 0;font-size:0.9rem;color:var(--sub);">※別冊解答PDFは、本冊PDFと画面を左右に2分割して並べると使いやすくなります。</p>
+    </section>
+
+    <section class="info-card">
+      <h2>全63巻の全体計画（ロードマップ）</h2>
+      <p style="margin:0 0 10px;font-size:0.9rem;color:var(--sub);">使う数学や物理の道具が必ず前の巻で登場するよう、全63巻の依存関係をそろえて設計しています。</p>
+      <details>
+        <summary style="cursor:pointer;font-weight:700;color:var(--blue);font-size:0.92rem;">全63巻のタイトル一覧を開く</summary>
+        <div style="margin-top:10px;">
+          <div class="rm-group"><h4>第1部　運動と変化</h4><ul><li class="is-pub"><span class="rm-no">第1巻</span> 変化を数える：微分・積分と1次元の運動 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第2巻</span> 近似の技術：テイラー展開・指数関数・オイラーの公式 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第3巻</span> 運動方程式を解く：微分方程式と1自由度の振動 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第4巻</span> 空間へ：ベクトル・偏微分・勾配と、仕事とエネルギー <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第5巻</span> 保存則：運動量・角運動量と質点系、重積分 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第6巻</span> 惑星の軌道：中心力とケプラー問題 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第7巻</span> 回る世界：剛体の回転と非慣性系 <span class="rm-tag pub">公開中</span></li></ul></div><div class="rm-group"><h4>第2部　振動から場へ</h4><ul><li class="is-pub"><span class="rm-no">第8巻</span> 線形代数Ⅰ：ベクトル空間と行列 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第9巻</span> 線形代数Ⅱ：固有値・対角化と基準振動 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第10巻</span> フーリエ解析：波を成分に分ける <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第11巻</span> 粒子から場へ：弦の波動方程式と波の性質 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第12巻</span> 解析力学Ⅰ：変分法と最小作用の原理 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第13巻</span> 解析力学Ⅱ：ネーターの定理、微小振動、剛体 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第14巻</span> 解析力学Ⅲ：ハミルトン形式と相空間 <span class="rm-tag pub">公開中</span></li></ul></div><div class="rm-group"><h4>第3部　電場と磁場</h4><ul><li class="is-pub"><span class="rm-no">第15巻</span> ベクトル解析Ⅰ：流束と発散、ガウスの定理 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第16巻</span> ベクトル解析Ⅱ：回転とストークスの定理、曲線座標 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第17巻</span> 静電場Ⅰ：ガウスの法則とポテンシャル <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第18巻</span> 静電場Ⅱ：導体、静電エネルギー、多重極 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第19巻</span> 静磁場：電流がつくる磁場 <span class="rm-tag pub">公開中</span></li><li class="is-pub"><span class="rm-no">第20巻</span> 電磁誘導：ファラデーの法則とインダクタンス <span class="rm-tag pub">公開中</span></li><li class="is-wip"><span class="rm-no">第21巻</span> マクスウェル方程式の完成：変位電流、エネルギーの流れ、ゲージ <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第22巻</span> 物質中の電磁場：分極・磁化と D・H <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第23巻</span> 電磁波Ⅰ：波動方程式、平面波、偏光 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第24巻</span> 電磁波Ⅱ：反射・屈折・干渉・回折と導体中の波 <span class="rm-tag wip">制作予定</span></li></ul></div><div class="rm-group"><h4>第4部　複素関数・放射・相対論</h4><ul><li class="is-wip"><span class="rm-no">第25巻</span> 複素関数論：正則関数と留数、平面の場と振動への応用 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第26巻</span> 偏微分方程式Ⅰ：変数分離とルジャンドル多項式 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第27巻</span> 偏微分方程式Ⅱ：特殊関数とグリーン関数 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第28巻</span> 放射：動く電荷が光を出すしくみ <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第29巻</span> 特殊相対論Ⅰ：ローレンツ変換と時空図 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第30巻</span> 特殊相対論Ⅱ：4元ベクトルと相対論的な力学 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第31巻</span> 電磁気学の共変形式：電場と磁場はひとつのもの <span class="rm-tag wip">制作予定</span></li></ul></div><div class="rm-group"><h4>第5部　熱と統計</h4><ul><li class="is-wip"><span class="rm-no">第32巻</span> 熱力学Ⅰ：第一法則・第二法則・エントロピー <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第33巻</span> 熱力学Ⅱ：熱力学関数と相平衡 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第34巻</span> 確率と統計：ばらつきの数学 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第35巻</span> 統計力学Ⅰ：等重率とエントロピーの正体 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第36巻</span> 統計力学Ⅱ：分配関数と理想気体 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第37巻</span> 相転移：相互作用と秩序 <span class="rm-tag wip">制作予定</span></li></ul></div><div class="rm-group"><h4>第6部　量子の世界</h4><ul><li class="is-wip"><span class="rm-no">第38巻</span> 量子力学Ⅰ：波動関数とシュレディンガー方程式 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第39巻</span> 量子力学Ⅱ：1次元の問題と不確定性 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第40巻</span> 量子力学Ⅲ：状態ベクトルと演算子 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第41巻</span> 量子力学Ⅳ：角運動量と水素原子 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第42巻</span> 量子力学Ⅴ：スピン、角運動量の合成、もつれ <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第43巻</span> 量子力学Ⅵ：摂動論と近似法 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第44巻</span> 量子力学Ⅶ：遷移、同種粒子、散乱 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第45巻</span> 量子統計：フェルミ粒子とボース粒子 <span class="rm-tag wip">制作予定</span></li></ul></div><div class="rm-group"><h4>第7部　発展編</h4><ul><li class="is-wip"><span class="rm-no">第46巻</span> 群と表現：対称性の数学 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第47巻</span> テンソルと曲がった空間 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第48巻</span> 一般相対論Ⅰ：等価原理と測地線 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第49巻</span> 一般相対論Ⅱ：アインシュタイン方程式、ブラックホール、重力波 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第50巻</span> 場の量子論入門Ⅰ：相対論的な波動方程式 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第51巻</span> 場の量子論入門Ⅱ：場の量子化と粒子 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第52巻</span> 物性物理Ⅰ：結晶と格子振動 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第53巻</span> 物性物理Ⅱ：電子とバンド、半導体 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第54巻</span> 物性物理Ⅲ：磁性と超伝導の入口 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第55巻</span> 原子・分子・光の物理 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第56巻</span> 原子核物理 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第57巻</span> 素粒子物理 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第58巻</span> 宇宙物理・天体物理 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第59巻</span> 流体と連続体 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第60巻</span> プラズマ物理 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第61巻</span> 非線形力学とカオス <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第62巻</span> 量子情報 <span class="rm-tag wip">制作予定</span></li><li class="is-wip"><span class="rm-no">第63巻</span> 実験と誤差、計算物理 <span class="rm-tag wip">制作予定</span></li></ul></div>
+        </div>
+      </details>
+    </section>
+
+    <section class="info-card">
+      <h2>わかりにくい所や誤りを見つけたら</h2>
+      <p style="margin:0 0 12px;font-size:0.92rem;">
+        現在は先行公開のアルファ版です。「ここで手が止まった」「この説明がわかりにくい」といった箇所や、誤植・式の誤りを見つけた場合は、ぜひ GitHub の Issues からお知らせください。教材の改良に使わせていただきます。
+      </p>
+      <a class="btn btn-secondary" href="https://github.com/a-aaoooiii/physics-series-alpha/issues/new?template=feedback.yml" target="_blank" rel="noopener">フィードバック・誤植報告フォームを開く（GitHub Issues）</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin:0 0 8px;">
+        <strong>ライセンス：</strong>本シリーズのPDF教材・文章・図版は
+        <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ja" target="_blank" rel="noopener">クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際（CC BY-NC-ND 4.0）</a>
+        のもとで公開しています。<br>
+        個人の学習・印刷・学校の授業や勉強会での無料配布は自由に行えます（クレジット表示をお願いします）。営利目的での利用・販売、および改変物の配布はできません。
+      </p>
+      <p style="margin:0;">
+        <strong>書体について：</strong>PDF本文には IBM Plex Sans・BIZ UDゴシック、数式には IBM Plex Math（一部記号の補完に New Computer Modern Math）を使用しています（いずれも SIL Open Font License 1.1 等に基づくオープンフォント）。
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

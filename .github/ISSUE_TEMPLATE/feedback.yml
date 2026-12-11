@@ -1,0 +1,35 @@
+name: わかりにくい所・誤りの報告
+description: 読んでいて止まった所、式や図の誤り、誤植を知らせる
+title: "第○巻 第○節：（短く）"
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 場所
+      description: 巻・節・ページ（別冊なら「解○」）と、どの式・図・文か
+      placeholder: 第1巻 第5節 p.32、ステップ3の2つ目の式
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - わかりにくい（どこで止まったか）
+        - 式・数値・図の誤り
+        - 誤植・表記
+        - 組版（字間、はみ出し、図の重なりなど）
+        - そのほか
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きたか
+      description: どう読んで、どこで止まったか。誤りなら、どう計算するとどうなったか
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: こうなっていれば読める、という案（あれば）
