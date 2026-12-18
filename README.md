@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜10巻、全99節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜11巻、全110節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -27,6 +27,7 @@
 | 08 | [線形代数Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v08-study.pdf) | ベクトル空間と行列 | 168 |
 | 09 | [線形代数Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v09-study.pdf) | 固有値・対角化と基準振動 | 158 |
 | 10 | [フーリエ解析](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v10-study.pdf) | 波を成分に分ける | 181 |
+| 11 | [粒子から場へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v11-study.pdf) | 弦の波動方程式と波の性質 | 161 |
 
 ## 1節の進め方
 
