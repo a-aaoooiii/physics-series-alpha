@@ -6,8 +6,8 @@ body:
     id: where
     attributes:
       label: 場所
-      description: 巻・節・ページ（別冊なら「解○」）と、どの式・図・文か
-      placeholder: 第1巻 第5節 p.32、ステップ3の2つ目の式
+      description: 巻・節・ページ（自習版PDFのページ番号）と、どの式・図・文か
+      placeholder: 第1巻 第3節 p.32、ステップ3の2つ目の式
     validations:
       required: true
   - type: dropdown

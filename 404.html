@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新しい本棚へ｜物理学シリーズ</title>
+<link rel="stylesheet" href="https://a-aaoooiii.github.io/physics-series-alpha/assets/reading.css">
+</head><body><main class="wrap" style="max-width:620px;padding-top:13vh">
+<a class="brand" href="https://a-aaoooiii.github.io/physics-series-alpha/"><img src="https://a-aaoooiii.github.io/physics-series-alpha/assets/mark.svg" width="32" height="32" alt="">物理学シリーズ</a>
+<h1 style="font-size:2rem;margin-top:2rem">新しい本棚へ</h1>
+<p id="why">ご指定のページは見つかりません。旧版の本冊と別冊解答は、1冊にまとめた自習版に順次切り替えています。</p>
+<div class="start"><a id="resume" href="https://a-aaoooiii.github.io/physics-series-alpha/">本棚を開く</a></div>
+</main><script>
+try {
+  const name=decodeURIComponent(location.pathname.split('/').pop());
+  const match=name.match(/^v(\d{2})_(本冊|別冊解答)\.pdf$/);
+  if(match && +match[1]>0 && +match[1]<=20){
+    const n=+match[1];
+    if(n<=9){
+      document.getElementById('why').textContent='第'+n+'巻の本文・問題・解答は自習版にまとめました。ページ番号が変わったため、2ページ目の目次から探してください。';
+      const jump=document.createElement('a');
+      jump.href='https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v'+match[1]+'-study.pdf#page=2';
+      jump.textContent='第'+n+'巻の目次を開く →';
+      document.querySelector('.start').prepend(jump);
+    } else document.getElementById('why').textContent='第'+n+'巻の旧版は公開を終了しました。自習版ができ次第、本棚に追加します。';
+  }
+} catch {}
+</script></body></html>
