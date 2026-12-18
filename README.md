@@ -12,7 +12,7 @@
 
 | 巻 | 自習版 | 主な内容 | ページ数 |
 |---:|---|---|---:|
-| 01 | [変化を数える](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf) | 微分・積分と1次元の運動 | 159 |
+| 01 | [変化を数える](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf) | 微分・積分と1次元の運動 | 160 |
 | 02 | [近似の技術](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v02-study.pdf) | テイラー展開・指数関数・オイラーの公式 | 151 |
 | 03 | [運動方程式を解く](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v03-study.pdf) | 微分方程式と1自由度の振動 | 163 |
 | 04 | [空間へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v04-study.pdf) | ベクトル・偏微分・勾配と、仕事とエネルギー | 168 |
