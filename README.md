@@ -14,7 +14,7 @@
 |---:|---|---|---:|
 | 01 | [変化を数える](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf) | 微分・積分と1次元の運動 | 159 |
 | 02 | [近似の技術](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v02-study.pdf) | テイラー展開・指数関数・オイラーの公式 | 151 |
-| 03 | [運動方程式を解く](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v03-study.pdf) | 微分方程式と1自由度の振動 | 161 |
+| 03 | [運動方程式を解く](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v03-study.pdf) | 微分方程式と1自由度の振動 | 163 |
 | 04 | [空間へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v04-study.pdf) | ベクトル・偏微分・勾配と、仕事とエネルギー | 168 |
 | 05 | [保存則](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v05-study.pdf) | 運動量・角運動量と質点系、重積分 | 164 |
 | 06 | [惑星の軌道](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v06-study.pdf) | 中心力とケプラー問題 | 135 |
