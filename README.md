@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜15巻、全147節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜16巻、全154節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -37,6 +37,7 @@
 | 巻 | 自習版 | 主な内容 | ページ数 |
 |---:|---|---|---:|
 | 15 | [ベクトル解析Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v15-study.pdf) | 流束と発散、ガウスの定理 | 149 |
+| 16 | [ベクトル解析Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v16-study.pdf) | 回転とストークスの定理、曲線座標 | 109 |
 
 ## 1節の進め方
 
