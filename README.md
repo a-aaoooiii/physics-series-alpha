@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜23巻、全211節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜24巻、全219節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -45,6 +45,7 @@
 | 21 | [マクスウェル方程式の完成](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v21-study.pdf) | 変位電流、エネルギーの流れ、ゲージ | 125 |
 | 22 | [物質中の電磁場](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v22-study.pdf) | 分極・磁化とD・H | 126 |
 | 23 | [電磁波Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v23-study.pdf) | 波動方程式、平面波、偏光 | 115 |
+| 24 | [電磁波Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v24-study.pdf) | 反射・屈折・干渉・回折と導体中の波 | 133 |
 
 ## 1節の進め方
 
