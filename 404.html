@@ -13,7 +13,7 @@ try {
   const match=name.match(/^v(\d{2})_(本冊|別冊解答)\.pdf$/);
   if(match && +match[1]>0 && +match[1]<=20){
     const n=+match[1];
-    if(n<=28){
+    if(n<=29){
       document.getElementById('why').textContent='第'+n+'巻の本文・問題・解答は自習版にまとめました。ページ番号が変わったため、2ページ目の目次から探してください。';
       const jump=document.createElement('a');
       jump.href='https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v'+match[1]+'-study.pdf#page=2';
