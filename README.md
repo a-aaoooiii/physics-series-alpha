@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜34巻、全309節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜35巻、全317節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -66,6 +66,7 @@
 | 32 | [熱力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v32-study.pdf) | 第一法則・第二法則・エントロピー | 140 |
 | 33 | [熱力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v33-study.pdf) | 熱力学関数と相平衡 | 121 |
 | 34 | [確率と統計](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v34-study.pdf) | ばらつきの数学 | 130 |
+| 35 | [統計力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v35-study.pdf) | 等重率とエントロピーの正体 | 124 |
 
 ## 1節の進め方
 
