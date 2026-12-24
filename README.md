@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜30巻、全272節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜31巻、全281節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -57,6 +57,7 @@
 | 28 | [放射](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v28-study.pdf) | 動く電荷が光を出すしくみ | 123 |
 | 29 | [特殊相対論Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v29-study.pdf) | ローレンツ変換と時空図 | 103 |
 | 30 | [特殊相対論Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v30-study.pdf) | 4元ベクトルと相対論的な力学 | 93 |
+| 31 | [電磁気学の共変形式](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v31-study.pdf) | 電場と磁場はひとつのもの | 131 |
 
 ## 1節の進め方
 
