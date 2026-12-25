@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜45巻、全414節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜46巻、全422節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -82,6 +82,12 @@
 | 43 | [量子力学Ⅵ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v43-study.pdf) | 摂動論と近似法 | 156 |
 | 44 | [量子力学Ⅶ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v44-study.pdf) | 遷移、同種粒子、散乱 | 150 |
 | 45 | [量子統計](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v45-study.pdf) | フェルミ粒子とボース粒子 | 163 |
+
+### 第7部　発展編
+
+| 巻 | 自習版 | 主な内容 | ページ数 |
+|---:|---|---|---:|
+| 46 | [群と表現](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v46-study.pdf) | 対称性の数学 | 131 |
 
 ## 1節の進め方
 
