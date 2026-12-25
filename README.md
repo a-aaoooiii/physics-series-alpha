@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜38巻、全346節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜39巻、全354節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -75,6 +75,7 @@
 | 巻 | 自習版 | 主な内容 | ページ数 |
 |---:|---|---|---:|
 | 38 | [量子力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v38-study.pdf) | 波動関数とシュレディンガー方程式 | 140 |
+| 39 | [量子力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v39-study.pdf) | 1次元の問題と不確定性 | 119 |
 
 ## 1節の進め方
 
