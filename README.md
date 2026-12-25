@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜41巻、全374節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜42巻、全381節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -78,6 +78,7 @@
 | 39 | [量子力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v39-study.pdf) | 1次元の問題と不確定性 | 119 |
 | 40 | [量子力学Ⅲ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v40-study.pdf) | 状態ベクトルと演算子 | 148 |
 | 41 | [量子力学Ⅳ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v41-study.pdf) | 角運動量と水素原子 | 149 |
+| 42 | [量子力学Ⅴ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v42-study.pdf) | スピン、角運動量の合成、もつれ | 110 |
 
 ## 1節の進め方
 
