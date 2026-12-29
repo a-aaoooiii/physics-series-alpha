@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜52巻、全470節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜53巻、全480節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -94,6 +94,7 @@
 | 50 | [場の量子論入門Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v50-study.pdf) | 相対論的な波動方程式 | 124 |
 | 51 | [場の量子論入門Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v51-study.pdf) | 場の量子化と粒子 | 120 |
 | 52 | [物性物理Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v52-study.pdf) | 結晶と格子振動 | 132 |
+| 53 | [物性物理Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v53-study.pdf) | 電子とバンド、半導体 | 162 |
 
 ## 1節の進め方
 
