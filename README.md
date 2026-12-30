@@ -36,7 +36,7 @@
 
 | 巻 | 自習版 | 主な内容 | ページ数 |
 |---:|---|---|---:|
-| 15 | [ベクトル解析Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v15-study.pdf) | 流束と発散、ガウスの定理 | 149 |
+| 15 | [ベクトル解析Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v15-study.pdf) | 流束と発散、ガウスの定理 | 151 |
 | 16 | [ベクトル解析Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v16-study.pdf) | 回転とストークスの定理、曲線座標 | 109 |
 | 17 | [静電場Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v17-study.pdf) | ガウスの法則とポテンシャル | 154 |
 | 18 | [静電場Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v18-study.pdf) | 導体、静電エネルギー、多重極 | 127 |
