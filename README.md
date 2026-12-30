@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜58巻、全532節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜59巻、全544節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -100,6 +100,7 @@
 | 56 | [原子核物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v56-study.pdf) | 陽子と中性子の量子力学で、結合と崩壊を読む | 152 |
 | 57 | [素粒子物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v57-study.pdf) | 対称性とゲージ原理で、物質と力を整理する | 191 |
 | 58 | [宇宙物理・天体物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v58-study.pdf) | 星の一生と宇宙の歴史を、シリーズの道具で読み解く | 176 |
+| 59 | [流体と連続体](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v59-study.pdf) | 流れと変形を、場の言葉で書く | 183 |
 
 ## 1節の進め方
 
