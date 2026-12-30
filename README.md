@@ -1,6 +1,6 @@
 # 物理学シリーズ　自習版
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜61巻、全559節** です。各巻に本文、問題、解答をまとめました。
+高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜62巻、全570節** です。各巻に本文、問題、解答をまとめました。
 
 **[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
 
@@ -103,6 +103,7 @@
 | 59 | [流体と連続体](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v59-study.pdf) | 流れと変形を、場の言葉で書く | 183 |
 | 60 | [プラズマ物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v60-study.pdf) | 電離した気体を、電磁気と統計と流体で読む | 116 |
 | 61 | [非線形力学とカオス](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v61-study.pdf) | 相空間の幾何で、分岐とカオスを読む | 131 |
+| 62 | [量子情報](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v62-study.pdf) | 量子ビットで、計算と通信を組み立てる | 164 |
 
 ## 1節の進め方
 
