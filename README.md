@@ -17,7 +17,7 @@
 | 03 | [運動方程式を解く](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v03-study.pdf) | 微分方程式と1自由度の振動 | 163 |
 | 04 | [空間へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v04-study.pdf) | ベクトル・偏微分・勾配と、仕事とエネルギー | 168 |
 | 05 | [保存則](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v05-study.pdf) | 運動量・角運動量と質点系、重積分 | 164 |
-| 06 | [惑星の軌道](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v06-study.pdf) | 中心力とケプラー問題 | 135 |
+| 06 | [惑星の軌道](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v06-study.pdf) | 中心力とケプラー問題 | 137 |
 | 07 | [回る世界](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v07-study.pdf) | 剛体の回転と非慣性系 | 170 |
 
 ### 第2部　振動から場へ
