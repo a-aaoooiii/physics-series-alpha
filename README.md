@@ -25,7 +25,7 @@
 | 巻 | 自習版 | 主な内容 | ページ数 |
 |---:|---|---|---:|
 | 08 | [線形代数Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v08-study.pdf) | ベクトル空間と行列 | 168 |
-| 09 | [線形代数Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v09-study.pdf) | 固有値・対角化と基準振動 | 158 |
+| 09 | [線形代数Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v09-study.pdf) | 固有値・対角化と基準振動 | 159 |
 | 10 | [フーリエ解析](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v10-study.pdf) | 波を成分に分ける | 181 |
 | 11 | [粒子から場へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v11-study.pdf) | 弦の波動方程式と波の性質 | 161 |
 | 12 | [解析力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v12-study.pdf) | 変分法と最小作用の原理 | 159 |
