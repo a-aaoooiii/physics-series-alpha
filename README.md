@@ -42,7 +42,7 @@
 | 18 | [静電場Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v18-study.pdf) | 導体、静電エネルギー、多重極 | 128 |
 | 19 | [静磁場](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v19-study.pdf) | 電流がつくる磁場 | 147 |
 | 20 | [電磁誘導](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v20-study.pdf) | ファラデーの法則とインダクタンス | 130 |
-| 21 | [マクスウェル方程式の完成](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v21-study.pdf) | 変位電流、エネルギーの流れ、ゲージ | 125 |
+| 21 | [マクスウェル方程式の完成](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v21-study.pdf) | 変位電流、エネルギーの流れ、ゲージ | 126 |
 | 22 | [物質中の電磁場](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v22-study.pdf) | 分極・磁化とD・H | 126 |
 | 23 | [電磁波Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v23-study.pdf) | 波動方程式、平面波、偏光 | 115 |
 | 24 | [電磁波Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v24-study.pdf) | 反射・屈折・干渉・回折と導体中の波 | 133 |
