@@ -1,121 +1,96 @@
-# 物理学シリーズ　自習版
+**English** | [日本語](ja/README.md)
 
-高校物理から、研究室で専門書を読み始めるまで。全63巻を予定しています。いま読めるのは **第1〜63巻、全582節** です。各巻に本文、問題、解答をまとめました。
+# Physics Series
 
-**[本棚で巻や節を探す](https://a-aaoooiii.github.io/physics-series-alpha/)**　｜　[第1巻を読む](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf)　｜　[全63巻の学習マップ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-series-map.pdf)　｜　[公開分をまとめて保存する](https://github.com/a-aaoooiii/physics-series-alpha/archive/refs/heads/main.zip)
+The series covers 63 volumes and 582 sections. Volume numbers match across languages and formats.
 
-## 読みたいところから始める
+| Format | Contents |
+| --- | --- |
+| Primer | An illustrated introduction without exercises. |
+| Textbook | Definitions, derivations, worked examples, exercises and solutions. |
+| Problems | Exercises, hints and worked solutions. |
 
-各巻のタイトルを押すとPDFが開きます。保存したPDFでは、2ページ目の目次から各節へ移動できます。
+## English textbooks
 
-### 第1部　運動と変化
+- [Volume 1. Calculus and motion in one dimension (PDF)][v01] · [source](en/volumes/v01/)
+- [Volume 2. Taylor series and approximations (PDF)][v02] · [source](en/volumes/v02/)
+- [Volume 3. Differential equations and oscillations (PDF)][v03] · [source](en/volumes/v03/)
 
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 01 | [変化を数える](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v01-study.pdf) | 微分・積分と1次元の運動 | 160 |
-| 02 | [近似の技術](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v02-study.pdf) | テイラー展開・指数関数・オイラーの公式 | 151 |
-| 03 | [運動方程式を解く](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v03-study.pdf) | 微分方程式と1自由度の振動 | 163 |
-| 04 | [空間へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v04-study.pdf) | ベクトル・偏微分・勾配と、仕事とエネルギー | 168 |
-| 05 | [保存則](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v05-study.pdf) | 運動量・角運動量と質点系、重積分 | 164 |
-| 06 | [惑星の軌道](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v06-study.pdf) | 中心力とケプラー問題 | 137 |
-| 07 | [回る世界](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v07-study.pdf) | 剛体の回転と非慣性系 | 170 |
+## Translations in progress
 
-### 第2部　振動から場へ
+- [Volume 34, section 5](en/volumes/v34/sec05.typ). The Poisson distribution.
 
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 08 | [線形代数Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v08-study.pdf) | ベクトル空間と行列 | 168 |
-| 09 | [線形代数Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v09-study.pdf) | 固有値・対角化と基準振動 | 159 |
-| 10 | [フーリエ解析](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v10-study.pdf) | 波を成分に分ける | 181 |
-| 11 | [粒子から場へ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v11-study.pdf) | 弦の波動方程式と波の性質 | 161 |
-| 12 | [解析力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v12-study.pdf) | 変分法と最小作用の原理 | 159 |
-| 13 | [解析力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v13-study.pdf) | ネーターの定理、微小振動、剛体 | 156 |
-| 14 | [解析力学Ⅲ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v14-study.pdf) | ハミルトン形式と相空間 | 144 |
+## Series overview
 
-### 第3部　電場と磁場
+The [Japanese edition](ja/README.md) includes a primer and a textbook for each volume.
+Problem sets for volumes 1–40 contain 1,021 problems in total. A dash indicates an unpublished set.
 
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 15 | [ベクトル解析Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v15-study.pdf) | 流束と発散、ガウスの定理 | 151 |
-| 16 | [ベクトル解析Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v16-study.pdf) | 回転とストークスの定理、曲線座標 | 109 |
-| 17 | [静電場Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v17-study.pdf) | ガウスの法則とポテンシャル | 154 |
-| 18 | [静電場Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v18-study.pdf) | 導体、静電エネルギー、多重極 | 128 |
-| 19 | [静磁場](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v19-study.pdf) | 電流がつくる磁場 | 147 |
-| 20 | [電磁誘導](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v20-study.pdf) | ファラデーの法則とインダクタンス | 130 |
-| 21 | [マクスウェル方程式の完成](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v21-study.pdf) | 変位電流、エネルギーの流れ、ゲージ | 126 |
-| 22 | [物質中の電磁場](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v22-study.pdf) | 分極・磁化とD・H | 126 |
-| 23 | [電磁波Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v23-study.pdf) | 波動方程式、平面波、偏光 | 115 |
-| 24 | [電磁波Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v24-study.pdf) | 反射・屈折・干渉・回折と導体中の波 | 133 |
+| Vol. | Topic | Sections | Problems in Japanese |
+| ---: | --- | ---: | ---: |
+| 1 | Calculus and motion in one dimension | 10 | 27 |
+| 2 | Taylor series and approximations | 8 | 26 |
+| 3 | Differential equations and oscillations | 11 | 26 |
+| 4 | Vectors, partial derivatives and motion | 11 | 26 |
+| 5 | Conservation laws and systems of particles | 10 | 26 |
+| 6 | Central forces and planetary orbits | 8 | 27 |
+| 7 | Rigid body rotation and noninertial frames | 10 | 27 |
+| 8 | Linear algebra I. Vector spaces and matrices | 10 | 26 |
+| 9 | Linear algebra II. Eigenvalues and normal modes | 10 | 26 |
+| 10 | Fourier series and transforms | 11 | 26 |
+| 11 | Waves on a string and the wave equation | 11 | 25 |
+| 12 | Analytical mechanics I. The principle of least action | 10 | 25 |
+| 13 | Analytical mechanics II. Symmetry and small oscillations | 9 | 25 |
+| 14 | Analytical mechanics III. Hamiltonian mechanics | 9 | 25 |
+| 15 | Vector calculus I. Flux and divergence | 9 | 26 |
+| 16 | Vector calculus II. Curl and Stokes’ theorem | 7 | 25 |
+| 17 | Electrostatics I. Gauss’s law and potential | 10 | 25 |
+| 18 | Electrostatics II. Conductors and multipoles | 8 | 25 |
+| 19 | Magnetostatics | 10 | 27 |
+| 20 | Electromagnetic induction | 7 | 26 |
+| 21 | Maxwell’s equations | 7 | 24 |
+| 22 | Electromagnetic fields in matter | 8 | 25 |
+| 23 | Electromagnetic waves I. Plane waves and polarization | 7 | 25 |
+| 24 | Electromagnetic waves II. Reflection, refraction and diffraction | 8 | 26 |
+| 25 | Complex analysis | 13 | 25 |
+| 26 | Partial differential equations I. Separation of variables | 10 | 25 |
+| 27 | Partial differential equations II. Green’s functions | 8 | 24 |
+| 28 | Electromagnetic radiation | 9 | 25 |
+| 29 | Special relativity I. Lorentz transformations | 7 | 25 |
+| 30 | Special relativity II. Relativistic mechanics | 6 | 24 |
+| 31 | Covariant electrodynamics | 9 | 26 |
+| 32 | Thermodynamics I. Energy and entropy | 10 | 25 |
+| 33 | Thermodynamics II. Phase equilibrium | 8 | 26 |
+| 34 | Probability and statistics | 10 | 26 |
+| 35 | Statistical mechanics I. Microstates and entropy | 8 | 25 |
+| 36 | Statistical mechanics II. Partition functions | 9 | 25 |
+| 37 | Phase transitions | 10 | 26 |
+| 38 | Quantum mechanics I. The Schrödinger equation | 10 | 26 |
+| 39 | Quantum mechanics II. One-dimensional systems | 8 | 26 |
+| 40 | Quantum mechanics III. State vectors and operators | 10 | 25 |
+| 41 | Quantum mechanics IV. Angular momentum and hydrogen | 10 | — |
+| 42 | Quantum mechanics V. Spin and entanglement | 7 | — |
+| 43 | Quantum mechanics VI. Approximation methods | 11 | — |
+| 44 | Quantum mechanics VII. Transitions and scattering | 10 | — |
+| 45 | Quantum statistics | 12 | — |
+| 46 | Groups and representations | 8 | — |
+| 47 | Tensors, metrics and curvature | 8 | — |
+| 48 | General relativity I. The equivalence principle and geodesics | 9 | — |
+| 49 | General relativity II. Einstein’s equations | 9 | — |
+| 50 | Quantum field theory I. Relativistic wave equations | 7 | — |
+| 51 | Quantum field theory II. Field quantization | 7 | — |
+| 52 | Condensed matter I. Crystals and lattice vibrations | 8 | — |
+| 53 | Condensed matter II. Band structure and semiconductors | 10 | — |
+| 54 | Condensed matter III. Magnetism and superconductivity | 7 | — |
+| 55 | Atomic, molecular and optical physics | 11 | — |
+| 56 | Nuclear physics | 10 | — |
+| 57 | Particle physics | 12 | — |
+| 58 | Astrophysics and cosmology | 12 | — |
+| 59 | Fluid and continuum mechanics | 12 | — |
+| 60 | Plasma physics | 7 | — |
+| 61 | Nonlinear dynamics and chaos | 8 | — |
+| 62 | Quantum information | 11 | — |
+| 63 | Experimental uncertainty and numerical methods | 12 | — |
 
-### 第4部　複素関数・放射・相対論
-
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 25 | [複素関数論](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v25-study.pdf) | 正則関数と留数、平面の場と振動への応用 | 214 |
-| 26 | [偏微分方程式Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v26-study.pdf) | 変数分離とルジャンドル多項式 | 155 |
-| 27 | [偏微分方程式Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v27-study.pdf) | 特殊関数とグリーン関数 | 138 |
-| 28 | [放射](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v28-study.pdf) | 動く電荷が光を出すしくみ | 123 |
-| 29 | [特殊相対論Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v29-study.pdf) | ローレンツ変換と時空図 | 103 |
-| 30 | [特殊相対論Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v30-study.pdf) | 4元ベクトルと相対論的な力学 | 93 |
-| 31 | [電磁気学の共変形式](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v31-study.pdf) | 電場と磁場はひとつのもの | 131 |
-
-### 第5部　熱と統計
-
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 32 | [熱力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v32-study.pdf) | 第一法則・第二法則・エントロピー | 140 |
-| 33 | [熱力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v33-study.pdf) | 熱力学関数と相平衡 | 121 |
-| 34 | [確率と統計](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v34-study.pdf) | ばらつきの数学 | 130 |
-| 35 | [統計力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v35-study.pdf) | 等重率とエントロピーの正体 | 124 |
-| 36 | [統計力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v36-study.pdf) | 分配関数と理想気体 | 131 |
-| 37 | [相転移](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v37-study.pdf) | 相互作用と秩序 | 132 |
-
-### 第6部　量子の世界
-
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 38 | [量子力学Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v38-study.pdf) | 波動関数とシュレディンガー方程式 | 140 |
-| 39 | [量子力学Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v39-study.pdf) | 1次元の問題と不確定性 | 119 |
-| 40 | [量子力学Ⅲ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v40-study.pdf) | 状態ベクトルと演算子 | 148 |
-| 41 | [量子力学Ⅳ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v41-study.pdf) | 角運動量と水素原子 | 149 |
-| 42 | [量子力学Ⅴ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v42-study.pdf) | スピン、角運動量の合成、もつれ | 110 |
-| 43 | [量子力学Ⅵ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v43-study.pdf) | 摂動論と近似法 | 156 |
-| 44 | [量子力学Ⅶ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v44-study.pdf) | 遷移、同種粒子、散乱 | 150 |
-| 45 | [量子統計](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v45-study.pdf) | フェルミ粒子とボース粒子 | 163 |
-
-### 第7部　発展編
-
-| 巻 | 自習版 | 主な内容 | ページ数 |
-|---:|---|---|---:|
-| 46 | [群と表現](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v46-study.pdf) | 対称性の数学 | 131 |
-| 47 | [テンソルと曲がった空間](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v47-study.pdf) | 計量・共変微分・曲率 | 122 |
-| 48 | [一般相対論Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v48-study.pdf) | 等価原理と測地線 | 141 |
-| 49 | [一般相対論Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v49-study.pdf) | アインシュタイン方程式、ブラックホール、重力波 | 158 |
-| 50 | [場の量子論入門Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v50-study.pdf) | 相対論的な波動方程式 | 124 |
-| 51 | [場の量子論入門Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v51-study.pdf) | 場の量子化と粒子 | 120 |
-| 52 | [物性物理Ⅰ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v52-study.pdf) | 結晶と格子振動 | 132 |
-| 53 | [物性物理Ⅱ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v53-study.pdf) | 電子とバンド、半導体 | 162 |
-| 54 | [物性物理Ⅲ](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v54-study.pdf) | 磁性と超伝導の入口 | 137 |
-| 55 | [原子・分子・光の物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v55-study.pdf) | 準位の細かい構造と、光の吸収・放出 | 178 |
-| 56 | [原子核物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v56-study.pdf) | 陽子と中性子の量子力学で、結合と崩壊を読む | 152 |
-| 57 | [素粒子物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v57-study.pdf) | 対称性とゲージ原理で、物質と力を整理する | 191 |
-| 58 | [宇宙物理・天体物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v58-study.pdf) | 星の一生と宇宙の歴史を、シリーズの道具で読み解く | 176 |
-| 59 | [流体と連続体](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v59-study.pdf) | 流れと変形を、場の言葉で書く | 183 |
-| 60 | [プラズマ物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v60-study.pdf) | 電離した気体を、電磁気と統計と流体で読む | 116 |
-| 61 | [非線形力学とカオス](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v61-study.pdf) | 相空間の幾何で、分岐とカオスを読む | 131 |
-| 62 | [量子情報](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v62-study.pdf) | 量子ビットで、計算と通信を組み立てる | 164 |
-| 63 | [実験と誤差、計算物理](https://a-aaoooiii.github.io/physics-series-alpha/pdf/physics-v63-study.pdf) | データの不確かさを見積もり、方程式を計算機で解く | 170 |
-
-## 1節の進め方
-
-1. 初めての巻では、入口テストで前の巻の道具を確認します。忘れたところは、解答の「戻る場所」から復習できます。
-2. 解説例は途中式を書きながら読み、□の付いた例題と確認問題は自力で解きます。「解答へ」と「問題へ」で行き来できます。
-3. 巻を読み終えたら到達テストへ。翌日以降に初見問題の前半、数日後に後半を解き、条件が変わっても式を選べるか確かめてください。
-
-## この版について
-
-先行公開していた本冊と別冊解答を自習版に切り替えています。改訂と確認を終えた巻から順に、この本棚に追加します。以前保存したPDFとはページ番号が変わっています。
-
-読みにくい箇所や誤りは、[報告フォーム](https://github.com/a-aaoooiii/physics-series-alpha/issues/new?template=feedback.yml) に巻・節・ページと一緒にお寄せください。
-
-教材の利用条件は [CC BY-NC-ND 4.0](LICENSE) をご覧ください。PDFの書体は IBM Plex Sans、BIZ UDゴシック、IBM Plex Math、New Computer Modern Math を使用しています。
+[v01]: https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v1.0.0/en-textbook-v01-v1.0.0.pdf
+[v02]: https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v1.0.0/en-textbook-v02-v1.0.0.pdf
+[v03]: https://github.com/a-aaoooiii/physics-series-alpha/releases/download/v1.0.0/en-textbook-v03-v1.0.0.pdf

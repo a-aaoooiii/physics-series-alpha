@@ -1,0 +1,19 @@
+{
+  "train": {
+    "beta": 0.6, "gamma": 1.25, "snapshot": [-4, 0, 4],
+    "clocks": [3, 0, -3], "rays": [[0, -2.5, 7.5], [0, 10, 7.5]],
+    "round": 12.5, "proper": 10
+  },
+  "outbound": {
+    "beta": 0.8, "denominator": 3,
+    "thirds": [[0, 0], [0, 9], [-40, 50]], "return": 41, "ages": [10, 3, 3]
+  },
+  "probe": {
+    "beta": 0.5, "ship": [1, 2], "earthPerGamma": [2, 2.5],
+    "shipPerGamma": 1.25, "speed": 0.8
+  },
+  "transverse": {
+    "source": [0, 0], "observer": [0, -2.15], "velocity": [0.6, 0],
+    "radial": 0, "period": 1.25, "frequency": 0.8
+  }
+}

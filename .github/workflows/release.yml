@@ -1,0 +1,110 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag in the delivery catalog
+        type: string
+        required: true
+        default: v1.0.0
+      build_missing:
+        description: Build and upload missing PDFs only
+        type: boolean
+        default: false
+      sync_springs_blue:
+        description: Send verified release PDFs to springs.blue R2
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  verify-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate delivery catalog and manuscripts
+        run: |
+          python3 -B tools/readme.py --check
+          python3 -B tools/spine.py
+          python3 -B tools/lint.py
+          python3 -B tools/verify.py
+      - uses: typst-community/setup-typst@v4
+        if: inputs.build_missing == true
+        with:
+          typst-version: "0.15.1"
+      - name: Prepare to build missing PDFs
+        if: inputs.build_missing == true
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+          pip install -r tools/requirements-ci.txt
+      - name: Verify all release digests
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_MISSING: ${{ inputs.build_missing }}
+        run: |
+          args=()
+          if [[ "$BUILD_MISSING" == true ]]; then
+            args+=(--build-missing)
+          fi
+          python3 -B tools/release.py --tag "$TAG" "${args[@]}"
+
+  sync-springs-blue:
+    needs: verify-release
+    if: github.event_name == 'workflow_dispatch' && inputs.sync_springs_blue == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check R2 configuration
+        env:
+          SPRINGS_R2_ENDPOINT: ${{ secrets.SPRINGS_R2_ENDPOINT }}
+          SPRINGS_R2_BUCKET: ${{ secrets.SPRINGS_R2_BUCKET }}
+          SPRINGS_R2_ACCESS_KEY_ID: ${{ secrets.SPRINGS_R2_ACCESS_KEY_ID }}
+          SPRINGS_R2_SECRET_ACCESS_KEY: ${{ secrets.SPRINGS_R2_SECRET_ACCESS_KEY }}
+        run: |
+          missing=0
+          for name in SPRINGS_R2_ENDPOINT SPRINGS_R2_BUCKET SPRINGS_R2_ACCESS_KEY_ID SPRINGS_R2_SECRET_ACCESS_KEY; do
+            if [[ -z "${!name}" ]]; then
+              echo "::error::Set $name in Settings > Secrets and variables > Actions before syncing."
+              missing=1
+            fi
+          done
+          exit "$missing"
+      - name: Download from GitHub and verify all PDFs before uploading
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B tools/release.py --tag "$TAG" --sync-dir "$RUNNER_TEMP/pdfs"
+      - name: Upload catalog keys to R2
+        env:
+          SPRINGS_R2_ENDPOINT: ${{ secrets.SPRINGS_R2_ENDPOINT }}
+          SPRINGS_R2_BUCKET: ${{ secrets.SPRINGS_R2_BUCKET }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.SPRINGS_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.SPRINGS_R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+        run: |
+          while IFS=$'\t' read -r file key; do
+            aws s3 cp "$RUNNER_TEMP/pdfs/$file" "s3://$SPRINGS_R2_BUCKET/$key" \
+              --endpoint-url "$SPRINGS_R2_ENDPOINT" --content-type application/pdf \
+              --cache-control "public, max-age=31536000, immutable" --only-show-errors
+          done < "$RUNNER_TEMP/pdfs/upload.tsv"
